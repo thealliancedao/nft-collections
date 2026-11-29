@@ -4,7 +4,7 @@
  "shard": "s",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 14,
- "records": 593,
+ "records": 594,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -16647,13 +16647,13 @@
   "terra1xjusp8m8vzj9lgzj9guddfdfmsxaz8mhukmc6ffyvzc89usqjvts09nxcs": {
    "address": "terra1xjusp8m8vzj9lgzj9guddfdfmsxaz8mhukmc6ffyvzc89usqjvts09nxcs",
    "first_seen": "2026-10-14T03:06:46.317250786Z",
-   "last_seen": "2026-11-19T21:43:13.820188542Z",
-   "events_count": 18,
+   "last_seen": "2026-11-29T11:11:27.012372549Z",
+   "events_count": 19,
    "counts": {
     "locks_created": 1,
     "locks_received": 6,
     "lock_merges": 6,
-    "lock_adds": 5
+    "lock_adds": 6
    },
    "holdings_now": {
     "total": 1,
@@ -17235,6 +17235,34 @@
      "usd": 0.29364564078344657,
      "usd_basis": "price-history:2026-11-19 (tla)",
      "unit_usd": 0.08370491783553986,
+     "role": "from"
+    },
+    {
+     "txhash": "738CC1CEBB4DC675A232985521F2F0BAC8FEE663E7B0AD8675FAE61D2232A81D",
+     "height": 23969712,
+     "ts": "2026-11-29T11:11:27.012372549Z",
+     "msg_index": 0,
+     "kind": "lock_add",
+     "collection": "tla-locks",
+     "from": "terra1xjusp8m8vzj9lgzj9guddfdfmsxaz8mhukmc6ffyvzc89usqjvts09nxcs",
+     "price": {
+      "amount": "17470774647",
+      "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+     },
+     "lock": {
+      "fixed_power": "109882939750",
+      "voting_power": "988946457750",
+      "lock_end": "permanent",
+      "asset": null
+     },
+     "token_id": "3098",
+     "token_id_from": "metadata_changed",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "ampLUNA",
+     "denom_decimals": 6,
+     "usd": 1311.1963246327832,
+     "usd_basis": "price-history:2026-11-29 (tla)",
+     "unit_usd": 0.07505084068255301,
      "role": "from"
     }
    ]
