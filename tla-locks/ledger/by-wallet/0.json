@@ -4,7 +4,7 @@
  "shard": "0",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 7,
- "records": 523,
+ "records": 524,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -14814,11 +14814,11 @@
   "terra1mzelg87h36y6wvtgj6fh9s4crgx9acw63l3zc6f9px6pc5f8h8lqs0sux0": {
    "address": "terra1mzelg87h36y6wvtgj6fh9s4crgx9acw63l3zc6f9px6pc5f8h8lqs0sux0",
    "first_seen": "2025-08-12T13:04:07.945455157Z",
-   "last_seen": "2026-11-28T10:01:13.942952619Z",
-   "events_count": 63,
+   "last_seen": "2026-11-30T00:58:56.230229948Z",
+   "events_count": 64,
    "counts": {
     "locks_created": 1,
-    "lock_adds": 62
+    "lock_adds": 63
    },
    "holdings_now": {
     "total": 1,
@@ -16656,6 +16656,33 @@
      "usd": 0.011244579017080219,
      "usd_basis": "price-history:2026-11-28 (tla)",
      "unit_usd": 0.07774774780355405,
+     "role": "from"
+    },
+    {
+     "txhash": "9E7C2311E9AC0F9135132585EEBDB7597E60B91A18E221A848C08630D802674B",
+     "height": 23978292,
+     "ts": "2026-11-30T00:58:56.230229948Z",
+     "msg_index": 0,
+     "kind": "lock_add",
+     "collection": "tla-locks",
+     "from": "terra1mzelg87h36y6wvtgj6fh9s4crgx9acw63l3zc6f9px6pc5f8h8lqs0sux0",
+     "price": {
+      "amount": "167745",
+      "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+     },
+     "lock": {
+      "fixed_power": "517511466",
+      "voting_power": "44784646",
+      "lock_end": "214",
+      "asset": null
+     },
+     "token_id": "755",
+     "token_id_from": "metadata_changed",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "ampLUNA",
+     "denom_decimals": 6,
+     "usd": null,
+     "usd_reason": "price_history_month_missing:2026/11",
      "role": "from"
     }
    ]
