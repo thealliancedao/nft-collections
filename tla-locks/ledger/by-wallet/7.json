@@ -4,7 +4,7 @@
  "shard": "7",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 8,
- "records": 1900,
+ "records": 1902,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -375,19 +375,19 @@
   "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57": {
    "address": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
    "first_seen": "2026-09-30T16:58:42.809499702Z",
-   "last_seen": "2026-11-30T04:02:59.519521002Z",
-   "events_count": 1820,
+   "last_seen": "2026-11-30T17:13:11.463460739Z",
+   "events_count": 1822,
    "counts": {
     "locks_received": 624,
     "lock_merges": 732,
-    "lock_adds": 128,
-    "locks_created": 29,
+    "lock_adds": 129,
+    "locks_created": 30,
     "locks_sent": 14
    },
    "holdings_now": {
-    "total": 1,
+    "total": 2,
     "by_state": {
-     "locked": 1
+     "locked": 2
     },
     "tokens": [
      {
@@ -400,6 +400,27 @@
        "ts": "2026-11-21T09:47:28.722961322Z",
        "height": 23849277,
        "txhash": "E504A561B2107DA3DA33ABD993E138CD4771F984C22C819EE0B0651FE6D86BEC"
+      },
+      "broken": false
+     },
+     {
+      "token_id": "3955",
+      "state": "locked",
+      "since": "2026-11-30T17:13:11.463460739Z",
+      "since_height": 23988296,
+      "acquired": {
+       "kind": "lock_create",
+       "ts": "2026-11-30T17:13:11.463460739Z",
+       "height": 23988296,
+       "txhash": "C377C01A3870EED915CCA6A4B148C16EE95AE9D22237F83C1E8FAE84BDD026F3",
+       "price": {
+        "amount": "936550109",
+        "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+        "symbol": "ampLUNA",
+        "decimals": 6,
+        "usd": null,
+        "usd_basis": null
+       }
       },
       "broken": false
      }
@@ -16894,7 +16915,7 @@
     ]
    },
    "held_past_note": "closed positions; acquired:null = the ledger never saw the wallet get the token (it saw it leave, list, stake or come back), never a guess",
-   "held_ever_distinct": 944,
+   "held_ever_distinct": 945,
    "realized": {
     "round_trips": 0,
     "usd": {
@@ -60253,6 +60274,59 @@
      },
      "source": "forward:org-nft-flows",
      "role": "from"
+    },
+    {
+     "txhash": "7CDB82924B04413CD62B36DCE4A89CF53B67B176FE89F0CE02F360BA06B25500",
+     "height": 23988292,
+     "ts": "2026-11-30T17:12:47.746101141Z",
+     "msg_index": 0,
+     "kind": "lock_add",
+     "collection": "tla-locks",
+     "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+     "price": {
+      "amount": "1623910559",
+      "denom": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490"
+     },
+     "lock": {
+      "fixed_power": "1038272239952",
+      "voting_power": "9344450159568",
+      "lock_end": "permanent",
+      "asset": null
+     },
+     "token_id": "3900",
+     "token_id_from": "metadata_changed",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "arbLUNA",
+     "denom_decimals": 6,
+     "usd": null,
+     "usd_reason": "price_history_month_missing:2026/11",
+     "role": "from"
+    },
+    {
+     "txhash": "C377C01A3870EED915CCA6A4B148C16EE95AE9D22237F83C1E8FAE84BDD026F3",
+     "height": 23988296,
+     "ts": "2026-11-30T17:13:11.463460739Z",
+     "msg_index": 0,
+     "kind": "lock_create",
+     "collection": "tla-locks",
+     "token_id": "3955",
+     "to": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+     "lock": {
+      "fixed_power": "2335450935",
+      "voting_power": "21019058415",
+      "lock_end": "permanent",
+      "asset": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct:936550109"
+     },
+     "price": {
+      "amount": "936550109",
+      "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+     },
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "ampLUNA",
+     "denom_decimals": 6,
+     "usd": null,
+     "usd_reason": "price_history_month_missing:2026/11",
+     "role": "to"
     }
    ]
   },
