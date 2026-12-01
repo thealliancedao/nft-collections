@@ -4,7 +4,7 @@
  "shard": "3",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 62,
- "records": 1602,
+ "records": 1605,
  "system_addresses_excluded": 16,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -35893,8 +35893,8 @@
   "terra1uaxwcjuswy60cvr2lknks2j6kpwpqqhnuxlvu3": {
    "address": "terra1uaxwcjuswy60cvr2lknks2j6kpwpqqhnuxlvu3",
    "first_seen": "2024-01-01T13:27:19Z",
-   "last_seen": "2026-11-08T10:18:28.906946211Z",
-   "events_count": 16,
+   "last_seen": "2026-12-01T12:07:40.490088141Z",
+   "events_count": 19,
    "counts": {
     "bought": 2,
     "bids": 2,
@@ -35902,19 +35902,20 @@
     "minted": 1,
     "unstakes_enterprise": 3,
     "stakes": 4,
-    "claims": 1
+    "claims": 1,
+    "unstakes": 3
    },
    "holdings_now": {
     "total": 3,
     "by_state": {
-     "staked": 3
+     "unstaking": 3
     },
     "tokens": [
      {
       "token_id": "1665",
-      "state": "staked",
-      "since": "2026-11-08T10:18:28.906946211Z",
-      "since_height": 23655175,
+      "state": "unstaking",
+      "since": "2026-12-01T12:07:40.490088141Z",
+      "since_height": 24000071,
       "acquired": {
        "kind": "mint_purchase",
        "ts": "2024-02-29T14:28:44Z",
@@ -35929,13 +35930,14 @@
         "usd_basis": "price-history:2024-02-29 (coingecko)"
        }
       },
-      "broken": false
+      "broken": false,
+      "claim_duration": "time: 604800"
      },
      {
       "token_id": "5278",
-      "state": "staked",
-      "since": "2025-07-25T20:08:21.252107353Z",
-      "since_height": 16660917,
+      "state": "unstaking",
+      "since": "2026-12-01T12:07:40.490088141Z",
+      "since_height": 24000071,
       "acquired": {
        "kind": "sale",
        "ts": "2024-01-01T13:27:19Z",
@@ -35951,13 +35953,14 @@
         "usd_basis": null
        }
       },
-      "broken": false
+      "broken": false,
+      "claim_duration": "time: 604800"
      },
      {
       "token_id": "8876",
-      "state": "staked",
-      "since": "2025-07-25T20:08:21.252107353Z",
-      "since_height": 16660917,
+      "state": "unstaking",
+      "since": "2026-12-01T12:07:40.490088141Z",
+      "since_height": 24000071,
       "acquired": {
        "kind": "sale",
        "ts": "2024-01-01T13:51:30Z",
@@ -35973,7 +35976,8 @@
         "usd_basis": null
        }
       },
-      "broken": false
+      "broken": false,
+      "claim_duration": "time: 604800"
      }
     ]
    },
@@ -36312,6 +36316,51 @@
      "custodian": "daodao_voting",
      "source": "forward:org-nft-flows",
      "role": "from"
+    },
+    {
+     "txhash": "2164F4D9FF6010EF0E833D56DC515685ED18A0ACF8E96BA07CCD81D236C87EC4",
+     "height": 24000071,
+     "ts": "2026-12-01T12:07:40.490088141Z",
+     "msg_index": 0,
+     "kind": "unstake",
+     "collection": "adao",
+     "token_id": "8876",
+     "from": "terra1c57ur376szdv8rtes6sa9nst4k536dynunksu8tx5zu4z5u3am6qmvqx47",
+     "to": "terra1uaxwcjuswy60cvr2lknks2j6kpwpqqhnuxlvu3",
+     "custodian": "daodao_voting",
+     "claim_duration": "time: 604800",
+     "source": "forward:org-nft-flows",
+     "role": "to"
+    },
+    {
+     "txhash": "2164F4D9FF6010EF0E833D56DC515685ED18A0ACF8E96BA07CCD81D236C87EC4",
+     "height": 24000071,
+     "ts": "2026-12-01T12:07:40.490088141Z",
+     "msg_index": 0,
+     "kind": "unstake",
+     "collection": "adao",
+     "token_id": "5278",
+     "from": "terra1c57ur376szdv8rtes6sa9nst4k536dynunksu8tx5zu4z5u3am6qmvqx47",
+     "to": "terra1uaxwcjuswy60cvr2lknks2j6kpwpqqhnuxlvu3",
+     "custodian": "daodao_voting",
+     "claim_duration": "time: 604800",
+     "source": "forward:org-nft-flows",
+     "role": "to"
+    },
+    {
+     "txhash": "2164F4D9FF6010EF0E833D56DC515685ED18A0ACF8E96BA07CCD81D236C87EC4",
+     "height": 24000071,
+     "ts": "2026-12-01T12:07:40.490088141Z",
+     "msg_index": 0,
+     "kind": "unstake",
+     "collection": "adao",
+     "token_id": "1665",
+     "from": "terra1c57ur376szdv8rtes6sa9nst4k536dynunksu8tx5zu4z5u3am6qmvqx47",
+     "to": "terra1uaxwcjuswy60cvr2lknks2j6kpwpqqhnuxlvu3",
+     "custodian": "daodao_voting",
+     "claim_duration": "time: 604800",
+     "source": "forward:org-nft-flows",
+     "role": "to"
     }
    ]
   },
