@@ -335,5 +335,64 @@
   "usd_basis": "price-history:2026-12-01 (tla)",
   "unit_usd": 0.0772159877591738,
   "usd_repriced_at": "2026-12-01T17:44:40.251Z"
+ },
+ {
+  "txhash": "B9F858A6D074ECC26726812429A2E08931EF580EB291EADAABD1CF5D9A45341A",
+  "height": 24004130,
+  "ts": "2026-12-01T18:38:20.081861569Z",
+  "msg_index": 0,
+  "kind": "lock_migrate",
+  "collection": "tla-locks",
+  "token_id": "3961",
+  "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+  "lineage": {
+   "from_ids": [
+    "3960"
+   ],
+   "to_ids": [
+    "3961"
+   ]
+  },
+  "migrate": {
+   "amount_before": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct:27846323",
+   "fixed_power_before": "69503622",
+   "into": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:21459299"
+  },
+  "lock": {
+   "fixed_power": "67954997",
+   "voting_power": "611594973",
+   "lock_end": "permanent",
+   "asset": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:21459299"
+  },
+  "source": "forward:org-nft-flows"
+ },
+ {
+  "txhash": "D5CA08F9778100D427F446166BA7F9748126CB34B2A9A8094146F8BCD3977C2A",
+  "height": 24004132,
+  "ts": "2026-12-01T18:38:31.719870085Z",
+  "msg_index": 0,
+  "kind": "lock_merge",
+  "collection": "tla-locks",
+  "token_id": "3959",
+  "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+  "lineage": {
+   "from_ids": [
+    "3959",
+    "3961"
+   ],
+   "to_ids": [
+    "3959"
+   ],
+   "burned": [
+    "3961"
+   ]
+  },
+  "lock": {
+   "fixed_power": "1042022126065",
+   "voting_power": "9378199134585",
+   "lock_end": "permanent",
+   "asset": null
+  },
+  "source": "forward:org-nft-flows"
  }
 ]
