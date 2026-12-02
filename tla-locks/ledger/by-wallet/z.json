@@ -4,7 +4,7 @@
  "shard": "z",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 12,
- "records": 1346,
+ "records": 1347,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -11436,13 +11436,13 @@
   "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz": {
    "address": "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz",
    "first_seen": "2025-08-12T12:35:59.811123252Z",
-   "last_seen": "2026-12-01T10:01:30.523540741Z",
-   "events_count": 881,
+   "last_seen": "2026-12-02T10:01:10.036491326Z",
+   "events_count": 882,
    "counts": {
     "locks_created": 1,
     "locks_received": 46,
     "lock_merges": 46,
-    "lock_adds": 788
+    "lock_adds": 789
    },
    "holdings_now": {
     "total": 1,
@@ -36420,6 +36420,34 @@
      "unit_usd": 0.07668460570522402,
      "usd_repriced_at": "2026-12-01T11:44:42.764Z",
      "role": "from"
+    },
+    {
+     "txhash": "E487C3CAFD110D4652EF788B6DEC57420B6EFAD2894BFA2F5B1BD6B741047846",
+     "height": 24013723,
+     "ts": "2026-12-02T10:01:10.036491326Z",
+     "msg_index": 0,
+     "kind": "lock_add",
+     "collection": "tla-locks",
+     "from": "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz",
+     "price": {
+      "amount": "3569240",
+      "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+     },
+     "lock": {
+      "fixed_power": "113908086740",
+      "voting_power": "1025172780660",
+      "lock_end": "permanent",
+      "asset": null
+     },
+     "token_id": "754",
+     "token_id_from": "metadata_changed",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "ampLUNA",
+     "denom_decimals": 6,
+     "usd": 0.272622517481224,
+     "usd_basis": "price-history:2026-12-02 (tla)",
+     "unit_usd": 0.07638111123971042,
+     "role": "from"
     }
    ]
   },
@@ -36455,8 +36483,8 @@
         "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
         "symbol": "ampLUNA",
         "decimals": 6,
-        "usd": null,
-        "usd_basis": null
+        "usd": 8.485534805695588,
+        "usd_basis": "price-history:2026-12-02 (tla)"
        }
       },
       "broken": false
@@ -39046,8 +39074,10 @@
      "source": "forward:org-nft-flows",
      "denom_symbol": "ampLUNA",
      "denom_decimals": 6,
-     "usd": null,
-     "usd_reason": "price_history_month_missing:2026/12",
+     "usd": 8.485534805695588,
+     "usd_basis": "price-history:2026-12-02 (tla)",
+     "unit_usd": 0.07638111123971042,
+     "usd_repriced_at": "2026-12-02T10:44:37.020Z",
      "role": "to"
     }
    ]
