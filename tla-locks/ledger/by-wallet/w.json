@@ -4,7 +4,7 @@
  "shard": "w",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 12,
- "records": 667,
+ "records": 671,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -11207,8 +11207,8 @@
   "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw": {
    "address": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
    "first_seen": "2024-09-01T14:44:12Z",
-   "last_seen": "2026-11-12T16:34:56.410973433Z",
-   "events_count": 187,
+   "last_seen": "2026-12-04T22:15:49.674138095Z",
+   "events_count": 191,
    "counts": {
     "locks_created": 35,
     "lock_merges": 21,
@@ -11217,14 +11217,14 @@
     "lock_adds": 106,
     "listings": 6,
     "locks_withdrawn": 3,
-    "delists": 1
+    "delists": 5
    },
    "holdings_now": {
     "total": 15,
     "by_state": {
      "locked": 8,
-     "liquid": 2,
-     "listed:boost": 5
+     "liquid": 6,
+     "listed:boost": 1
     },
     "tokens": [
      {
@@ -11354,9 +11354,9 @@
      },
      {
       "token_id": "1154",
-      "state": "listed:boost",
-      "since": "2026-01-18T05:31:26.947016787Z",
-      "since_height": 19265575,
+      "state": "liquid",
+      "since": "2026-12-04T22:14:38.455971503Z",
+      "since_height": 24051334,
       "acquired": {
        "kind": "lock_create",
        "ts": "2026-01-18T05:29:20.22719086Z",
@@ -11375,9 +11375,9 @@
      },
      {
       "token_id": "1155",
-      "state": "listed:boost",
-      "since": "2026-01-18T10:27:31.980020313Z",
-      "since_height": 19268647,
+      "state": "liquid",
+      "since": "2026-12-04T22:15:01.687745406Z",
+      "since_height": 24051338,
       "acquired": {
        "kind": "lock_create",
        "ts": "2026-01-18T10:19:50.939965988Z",
@@ -11396,9 +11396,9 @@
      },
      {
       "token_id": "1156",
-      "state": "listed:boost",
-      "since": "2026-01-18T10:28:28.213419241Z",
-      "since_height": 19268657,
+      "state": "liquid",
+      "since": "2026-12-04T22:15:26.365721121Z",
+      "since_height": 24051342,
       "acquired": {
        "kind": "lock_create",
        "ts": "2026-01-18T10:21:06.670148171Z",
@@ -11417,9 +11417,9 @@
      },
      {
       "token_id": "1158",
-      "state": "listed:boost",
-      "since": "2026-01-18T10:34:04.617115799Z",
-      "since_height": 19268715,
+      "state": "liquid",
+      "since": "2026-12-04T22:15:49.674138095Z",
+      "since_height": 24051346,
       "acquired": {
        "kind": "lock_create",
        "ts": "2026-01-18T10:33:00.23018753Z",
@@ -17488,6 +17488,74 @@
      "usd_basis": "price-history:2026-11-12 (tla)",
      "unit_usd": 0.08629199806898775,
      "role": "from"
+    },
+    {
+     "txhash": "74251947F53496D962EA994ED098992AC60AAAEE4588221137B7EEA1DF52F8EB",
+     "height": 24051334,
+     "ts": "2026-12-04T22:14:38.455971503Z",
+     "msg_index": 0,
+     "kind": "delist",
+     "collection": "tla-locks",
+     "token_id": "1154",
+     "venue": "boost",
+     "from": "terra1kj7pasyahtugajx9qud02r5jqaf60mtm7g5v9utr94rmdfftx0vqspf4at",
+     "to": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+     "listing_id": "457",
+     "auction_id": null,
+     "cancelled_by": null,
+     "source": "forward:org-nft-flows",
+     "role": "to"
+    },
+    {
+     "txhash": "D28882974857A6292AD0A77DDECC4F8AA030DF6924233366784E78F12A37804E",
+     "height": 24051338,
+     "ts": "2026-12-04T22:15:01.687745406Z",
+     "msg_index": 0,
+     "kind": "delist",
+     "collection": "tla-locks",
+     "token_id": "1155",
+     "venue": "boost",
+     "from": "terra1kj7pasyahtugajx9qud02r5jqaf60mtm7g5v9utr94rmdfftx0vqspf4at",
+     "to": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+     "listing_id": "458",
+     "auction_id": null,
+     "cancelled_by": null,
+     "source": "forward:org-nft-flows",
+     "role": "to"
+    },
+    {
+     "txhash": "6C0F1A853D4C23093E7007C33A9EB4DE14CD4815444893D763CD8E2713C3D0EF",
+     "height": 24051342,
+     "ts": "2026-12-04T22:15:26.365721121Z",
+     "msg_index": 0,
+     "kind": "delist",
+     "collection": "tla-locks",
+     "token_id": "1156",
+     "venue": "boost",
+     "from": "terra1kj7pasyahtugajx9qud02r5jqaf60mtm7g5v9utr94rmdfftx0vqspf4at",
+     "to": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+     "listing_id": "459",
+     "auction_id": null,
+     "cancelled_by": null,
+     "source": "forward:org-nft-flows",
+     "role": "to"
+    },
+    {
+     "txhash": "B84E1109FF6DBF3770465280736DCB626739C4D9411C1D7B6FD1084B39742E56",
+     "height": 24051346,
+     "ts": "2026-12-04T22:15:49.674138095Z",
+     "msg_index": 0,
+     "kind": "delist",
+     "collection": "tla-locks",
+     "token_id": "1158",
+     "venue": "boost",
+     "from": "terra1kj7pasyahtugajx9qud02r5jqaf60mtm7g5v9utr94rmdfftx0vqspf4at",
+     "to": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+     "listing_id": "460",
+     "auction_id": null,
+     "cancelled_by": null,
+     "source": "forward:org-nft-flows",
+     "role": "to"
     }
    ]
   },
