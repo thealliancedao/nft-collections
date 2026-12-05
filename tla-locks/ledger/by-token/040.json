@@ -1,0 +1,100 @@
+{
+ "product": "tla-locks/ledger/by-token",
+ "collection": "tla-locks",
+ "shard": "040",
+ "shard_size": 100,
+ "range": [
+  4000,
+  4099
+ ],
+ "tokens_with_records": 1,
+ "records": 3,
+ "note": "every live ledger record of these tokens (superseded rows excluded), sorted; rebuilt by org-nft-flows when a token in this shard gains or re-prices a record",
+ "tokens": {
+  "4000": [
+   {
+    "txhash": "79AE45F45DDA1DB3DFAD4BCF5E600E417CD31A03CA4E0F247746A5A7A1CBF0E5",
+    "height": 24061919,
+    "ts": "2026-12-05T15:18:34.566425122Z",
+    "msg_index": 0,
+    "kind": "lock_split",
+    "collection": "tla-locks",
+    "token_id": "4000",
+    "to": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "lineage": {
+     "from_ids": [
+      "3999"
+     ],
+     "to_ids": [
+      "4000"
+     ]
+    },
+    "lock": {
+     "fixed_power": "19614",
+     "voting_power": "176526",
+     "lock_end": "permanent",
+     "asset": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:6190"
+    },
+    "source": "forward:org-nft-flows"
+   },
+   {
+    "txhash": "ED0FB970FD9B742078C86D0EEA19E49A7FA397024288A1767E26CDB0DA2E019E",
+    "height": 24061922,
+    "ts": "2026-12-05T15:18:50.148608251Z",
+    "msg_index": 0,
+    "kind": "lock_merge",
+    "collection": "tla-locks",
+    "token_id": "4000",
+    "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "lineage": {
+     "from_ids": [
+      "4000",
+      "3980"
+     ],
+     "to_ids": [
+      "4000"
+     ],
+     "burned": [
+      "3980"
+     ]
+    },
+    "lock": {
+     "fixed_power": "1042774137839",
+     "voting_power": "9384967240551",
+     "lock_end": "permanent",
+     "asset": null
+    },
+    "source": "forward:org-nft-flows"
+   },
+   {
+    "txhash": "3D0188303AA77D82EC28B974D7FB1BD9F2C85F740FC2758E90452732E2D7A520",
+    "height": 24061925,
+    "ts": "2026-12-05T15:19:07.772667406Z",
+    "msg_index": 0,
+    "kind": "lock_merge",
+    "collection": "tla-locks",
+    "token_id": "4000",
+    "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "lineage": {
+     "from_ids": [
+      "4000",
+      "3999"
+     ],
+     "to_ids": [
+      "4000"
+     ],
+     "burned": [
+      "3999"
+     ]
+    },
+    "lock": {
+     "fixed_power": "1042774157454",
+     "voting_power": "9384967417086",
+     "lock_end": "permanent",
+     "asset": null
+    },
+    "source": "forward:org-nft-flows"
+   }
+  ]
+ }
+}
