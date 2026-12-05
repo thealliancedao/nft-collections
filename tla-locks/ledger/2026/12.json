@@ -1558,5 +1558,115 @@
   "usd_basis": "price-history:2026-12-05 (tla)",
   "unit_usd": 0.06357856638833387,
   "usd_repriced_at": "2026-12-05T06:44:41.851Z"
+ },
+ {
+  "txhash": "31AFB2C762FF0B9F7F4E80E0AD6ED514837E5FC9A41C81311AC54066D279D1A3",
+  "height": 24057489,
+  "ts": "2026-12-05T08:09:44.679684986Z",
+  "msg_index": 0,
+  "kind": "lock_create",
+  "collection": "tla-locks",
+  "token_id": "3976",
+  "to": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+  "lock": {
+   "fixed_power": "54812030",
+   "voting_power": "493308270",
+   "lock_end": "permanent",
+   "asset": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct:21892428"
+  },
+  "price": {
+   "amount": "21892428",
+   "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+  },
+  "source": "forward:org-nft-flows",
+  "denom_symbol": "ampLUNA",
+  "denom_decimals": 6,
+  "usd": null,
+  "usd_reason": "price_history_month_missing:2026/12"
+ },
+ {
+  "txhash": "5DA4D705FE52030AC2CF282529D262D6C642FE149EA1E57AA546CA0194EE081A",
+  "height": 24057496,
+  "ts": "2026-12-05T08:10:25.064650562Z",
+  "msg_index": 0,
+  "kind": "lock_migrate",
+  "collection": "tla-locks",
+  "token_id": "3977",
+  "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+  "lineage": {
+   "from_ids": [
+    "3976"
+   ],
+   "to_ids": [
+    "3977"
+   ]
+  },
+  "migrate": {
+   "amount_before": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct:21892428",
+   "fixed_power_before": "54812030",
+   "into": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:17163748"
+  },
+  "lock": {
+   "fixed_power": "54379211",
+   "voting_power": "489412899",
+   "lock_end": "permanent",
+   "asset": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:17163748"
+  },
+  "source": "forward:org-nft-flows"
+ },
+ {
+  "txhash": "DBAFBD89A54153E4E88F83C5F49B2337C0724302C46296362EDABAFEFF21205B",
+  "height": 24057499,
+  "ts": "2026-12-05T08:10:42.489377244Z",
+  "msg_index": 0,
+  "kind": "lock_merge",
+  "collection": "tla-locks",
+  "token_id": "3959",
+  "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+  "lineage": {
+   "from_ids": [
+    "3959",
+    "3977"
+   ],
+   "to_ids": [
+    "3959"
+   ],
+   "burned": [
+    "3977"
+   ]
+  },
+  "lock": {
+   "fixed_power": "1042765845358",
+   "voting_power": "9384892608222",
+   "lock_end": "permanent",
+   "asset": null
+  },
+  "source": "forward:org-nft-flows"
+ },
+ {
+  "txhash": "F71178C46D1ABDF2A9BF4CD8E3B3CDEB5B43285011AC202C537BE19987732C08",
+  "height": 24057631,
+  "ts": "2026-12-05T08:23:32.333110707Z",
+  "msg_index": 0,
+  "kind": "lock_add",
+  "collection": "tla-locks",
+  "from": "terra1hvjx96msns8j8fnnx54gw4nhucc6fm04497nh7",
+  "price": {
+   "amount": "42959513",
+   "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+  },
+  "lock": {
+   "fixed_power": "18702802121",
+   "voting_power": "168325219089",
+   "lock_end": "permanent",
+   "asset": null
+  },
+  "token_id": "878",
+  "token_id_from": "metadata_changed",
+  "source": "forward:org-nft-flows",
+  "denom_symbol": "ampLUNA",
+  "denom_decimals": 6,
+  "usd": null,
+  "usd_reason": "price_history_month_missing:2026/12"
  }
 ]
