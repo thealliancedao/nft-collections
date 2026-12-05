@@ -4,7 +4,7 @@
  "shard": "x",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 5,
- "records": 1888,
+ "records": 1890,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -54,12 +54,12 @@
   "terra1529udnr992z5qc856t5ng0hx6ay4jxjry47mxx": {
    "address": "terra1529udnr992z5qc856t5ng0hx6ay4jxjry47mxx",
    "first_seen": "2026-09-25T17:59:08.103529581Z",
-   "last_seen": "2026-12-03T18:49:09.376015426Z",
-   "events_count": 1837,
+   "last_seen": "2026-12-05T09:01:29.977764191Z",
+   "events_count": 1839,
    "counts": {
     "locks_received": 15,
-    "locks_created": 887,
-    "locks_sent": 636,
+    "locks_created": 888,
+    "locks_sent": 637,
     "lock_merges": 272,
     "lock_adds": 10,
     "listings": 1,
@@ -71,8 +71,8 @@
     "tokens": []
    },
    "held_past": {
-    "total": 917,
-    "distinct_tokens": 914,
+    "total": 918,
+    "distinct_tokens": 915,
     "tokens": [
      {
       "token_id": "2500",
@@ -22133,11 +22133,35 @@
        "txhash": "E1D81A61712855D6F3092784040F045EA750052DBCBBC86700E26D660E6E7BFD"
       },
       "held_days": 0
+     },
+     {
+      "token_id": "3978",
+      "acquired": {
+       "kind": "lock_create",
+       "ts": "2026-12-05T09:01:18.419489807Z",
+       "height": 24058022,
+       "txhash": "64C358E301FE62DCE7AEA9550592F8B1A4562AD0D589A0D5CFF094D0921A9EAB",
+       "price": {
+        "amount": "193574",
+        "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+        "symbol": "ampLUNA",
+        "decimals": 6,
+        "usd": 0.01230715741005534,
+        "usd_basis": "price-history:2026-12-05 (tla)"
+       }
+      },
+      "released": {
+       "kind": "lock_transfer",
+       "ts": "2026-12-05T09:01:29.977764191Z",
+       "height": 24058024,
+       "txhash": "DA7142DD4D5D1C3FE74DE98EB69AEA43E4303AE093C0F1C0BDE8AB24800F5D3B"
+      },
+      "held_days": 0
      }
     ]
    },
    "held_past_note": "closed positions; acquired:null = the ledger never saw the wallet get the token (it saw it leave, list, stake or come back), never a guess",
-   "held_ever_distinct": 914,
+   "held_ever_distinct": 915,
    "realized": {
     "round_trips": 0,
     "usd": {
@@ -64051,6 +64075,46 @@
      "kind": "lock_transfer",
      "collection": "tla-locks",
      "token_id": "3970",
+     "from": "terra1529udnr992z5qc856t5ng0hx6ay4jxjry47mxx",
+     "to": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+     "source": "forward:org-nft-flows",
+     "role": "from"
+    },
+    {
+     "txhash": "64C358E301FE62DCE7AEA9550592F8B1A4562AD0D589A0D5CFF094D0921A9EAB",
+     "height": 24058022,
+     "ts": "2026-12-05T09:01:18.419489807Z",
+     "msg_index": 0,
+     "kind": "lock_create",
+     "collection": "tla-locks",
+     "token_id": "3978",
+     "to": "terra1529udnr992z5qc856t5ng0hx6ay4jxjry47mxx",
+     "lock": {
+      "fixed_power": "484658",
+      "voting_power": "1006584",
+      "lock_end": "237",
+      "asset": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct:193574"
+     },
+     "price": {
+      "amount": "193574",
+      "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+     },
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "ampLUNA",
+     "denom_decimals": 6,
+     "usd": 0.01230715741005534,
+     "usd_basis": "price-history:2026-12-05 (tla)",
+     "unit_usd": 0.06357856638833387,
+     "role": "to"
+    },
+    {
+     "txhash": "DA7142DD4D5D1C3FE74DE98EB69AEA43E4303AE093C0F1C0BDE8AB24800F5D3B",
+     "height": 24058024,
+     "ts": "2026-12-05T09:01:29.977764191Z",
+     "msg_index": 0,
+     "kind": "lock_transfer",
+     "collection": "tla-locks",
+     "token_id": "3978",
      "from": "terra1529udnr992z5qc856t5ng0hx6ay4jxjry47mxx",
      "to": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
      "source": "forward:org-nft-flows",
