@@ -4,7 +4,7 @@
  "shard": "z",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 12,
- "records": 1351,
+ "records": 1352,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -11436,13 +11436,13 @@
   "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz": {
    "address": "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz",
    "first_seen": "2025-08-12T12:35:59.811123252Z",
-   "last_seen": "2026-12-05T10:01:20.189667449Z",
-   "events_count": 885,
+   "last_seen": "2026-12-06T10:01:23.951964841Z",
+   "events_count": 886,
    "counts": {
     "locks_created": 1,
     "locks_received": 46,
     "lock_merges": 46,
-    "lock_adds": 792
+    "lock_adds": 793
    },
    "holdings_now": {
     "total": 1,
@@ -36534,6 +36534,33 @@
      "usd_basis": "price-history:2026-12-05 (tla)",
      "unit_usd": 0.06357856638833387,
      "usd_repriced_at": "2026-12-05T11:44:39.494Z",
+     "role": "from"
+    },
+    {
+     "txhash": "CFB85A11782FC308A3EAC30502FA151CAF6778B8C141A0C78018E3FFAA3E5040",
+     "height": 24073574,
+     "ts": "2026-12-06T10:01:23.951964841Z",
+     "msg_index": 0,
+     "kind": "lock_add",
+     "collection": "tla-locks",
+     "from": "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz",
+     "price": {
+      "amount": "2711484",
+      "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+     },
+     "lock": {
+      "fixed_power": "114320086473",
+      "voting_power": "1028880778257",
+      "lock_end": "permanent",
+      "asset": null
+     },
+     "token_id": "754",
+     "token_id_from": "metadata_changed",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "ampLUNA",
+     "denom_decimals": 6,
+     "usd": null,
+     "usd_reason": "price_history_month_missing:2026/12",
      "role": "from"
     }
    ]
