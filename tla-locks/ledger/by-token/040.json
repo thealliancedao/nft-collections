@@ -7,8 +7,8 @@
   4000,
   4099
  ],
- "tokens_with_records": 1,
- "records": 3,
+ "tokens_with_records": 5,
+ "records": 8,
  "note": "every live ledger record of these tokens (superseded rows excluded), sorted; rebuilt by org-nft-flows when a token in this shard gains or re-prices a record",
  "tokens": {
   "4000": [
@@ -92,6 +92,153 @@
      "voting_power": "9384967417086",
      "lock_end": "permanent",
      "asset": null
+    },
+    "source": "forward:org-nft-flows"
+   },
+   {
+    "txhash": "DE35E42202005C1CFDBD2C23604479944479DDACC4D810177E7345B60306889B",
+    "height": 24076324,
+    "ts": "2026-12-06T14:26:11.398166931Z",
+    "msg_index": 0,
+    "kind": "lock_merge",
+    "collection": "tla-locks",
+    "token_id": "4000",
+    "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "lineage": {
+     "from_ids": [
+      "4000",
+      "4004"
+     ],
+     "to_ids": [
+      "4000"
+     ],
+     "burned": [
+      "4004"
+     ]
+    },
+    "lock": {
+     "fixed_power": "1043381063087",
+     "voting_power": "9390429567783",
+     "lock_end": "permanent",
+     "asset": null
+    },
+    "source": "forward:org-nft-flows"
+   }
+  ],
+  "4001": [
+   {
+    "txhash": "ABEA636809A980D953A0D32CB76FCBE7C639DAD7FF92DB90490A3259D4C92EF0",
+    "height": 24075988,
+    "ts": "2026-12-06T13:53:48.59582323Z",
+    "msg_index": 0,
+    "kind": "lock_split",
+    "collection": "tla-locks",
+    "token_id": "4001",
+    "to": "terra1drpy2kdrz9l4m67quvrxnnn6tqxjkch5c9fq92",
+    "lineage": {
+     "from_ids": [
+      "3945"
+     ],
+     "to_ids": [
+      "4001"
+     ]
+    },
+    "lock": {
+     "fixed_power": "2506043",
+     "voting_power": "22554387",
+     "lock_end": "permanent",
+     "asset": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct:12752717681"
+    },
+    "source": "forward:org-nft-flows"
+   }
+  ],
+  "4002": [
+   {
+    "txhash": "ABEA636809A980D953A0D32CB76FCBE7C639DAD7FF92DB90490A3259D4C92EF0",
+    "height": 24075988,
+    "ts": "2026-12-06T13:53:48.59582323Z",
+    "msg_index": 1,
+    "kind": "lock_migrate",
+    "collection": "tla-locks",
+    "token_id": "4002",
+    "from": "terra1drpy2kdrz9l4m67quvrxnnn6tqxjkch5c9fq92",
+    "lineage": {
+     "from_ids": [
+      "3945"
+     ],
+     "to_ids": [
+      "4002"
+     ]
+    },
+    "migrate": {
+     "amount_before": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct:1000000",
+     "fixed_power_before": "2506043",
+     "into": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:765454"
+    },
+    "lock": {
+     "fixed_power": "2426357",
+     "voting_power": "21837213",
+     "lock_end": "permanent",
+     "asset": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:765454"
+    },
+    "source": "forward:org-nft-flows"
+   }
+  ],
+  "4003": [
+   {
+    "txhash": "10DC82A2866197FF08B6906329D5EA8E4FC4533918BE29C5A56E65903385C7CC",
+    "height": 24076318,
+    "ts": "2026-12-06T14:25:36.115992872Z",
+    "msg_index": 0,
+    "kind": "lock_create",
+    "collection": "tla-locks",
+    "token_id": "4003",
+    "to": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "lock": {
+     "fixed_power": "93363910",
+     "voting_power": "840275190",
+     "lock_end": "permanent",
+     "asset": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct:37255503"
+    },
+    "price": {
+     "amount": "37255503",
+     "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+    },
+    "source": "forward:org-nft-flows",
+    "denom_symbol": "ampLUNA",
+    "denom_decimals": 6,
+    "usd": null,
+    "usd_reason": "price_history_month_missing:2026/12"
+   }
+  ],
+  "4004": [
+   {
+    "txhash": "984374BB746DB07879741A730BBDFD58030FF5A8DE30C726793948CDD08CD3E8",
+    "height": 24076321,
+    "ts": "2026-12-06T14:25:53.846630057Z",
+    "msg_index": 0,
+    "kind": "lock_migrate",
+    "collection": "tla-locks",
+    "token_id": "4004",
+    "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "lineage": {
+     "from_ids": [
+      "4003"
+     ],
+     "to_ids": [
+      "4004"
+     ]
+    },
+    "migrate": {
+     "amount_before": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct:37255503",
+     "fixed_power_before": "93363910",
+     "into": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:28712995"
+    },
+    "lock": {
+     "fixed_power": "91015261",
+     "voting_power": "819137349",
+     "lock_end": "permanent",
+     "asset": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:28712995"
     },
     "source": "forward:org-nft-flows"
    }
