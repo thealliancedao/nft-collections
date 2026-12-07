@@ -4,7 +4,7 @@
  "shard": "t",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 64,
- "records": 1199,
+ "records": 1200,
  "system_addresses_excluded": 16,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -32409,24 +32409,25 @@
   "terra1yc8flsqnf5dj72yw3tnkf455aydfnar3ttfg3t": {
    "address": "terra1yc8flsqnf5dj72yw3tnkf455aydfnar3ttfg3t",
    "first_seen": "2024-02-29T14:40:15Z",
-   "last_seen": "2024-10-13T07:23:42Z",
-   "events_count": 3,
+   "last_seen": "2026-12-07T09:41:02.807563687Z",
+   "events_count": 4,
    "counts": {
     "minted": 1,
     "stakes_enterprise": 1,
-    "unstakes_enterprise": 1
+    "unstakes_enterprise": 1,
+    "transfers_out": 1
    },
    "holdings_now": {
+    "total": 0,
+    "by_state": {},
+    "tokens": []
+   },
+   "held_past": {
     "total": 1,
-    "by_state": {
-     "liquid": 1
-    },
+    "distinct_tokens": 1,
     "tokens": [
      {
       "token_id": "3467",
-      "state": "liquid",
-      "since": "2024-10-13T07:23:42Z",
-      "since_height": 12481564,
       "acquired": {
        "kind": "mint_purchase",
        "ts": "2024-02-29T14:40:15Z",
@@ -32441,14 +32442,15 @@
         "usd_basis": "price-history:2024-02-29 (coingecko)"
        }
       },
-      "broken": false
+      "released": {
+       "kind": "transfer",
+       "ts": "2026-12-07T09:41:02.807563687Z",
+       "height": 24088317,
+       "txhash": "39B326FE1A59CFC5AEF4E249FBEDC6111AFF104AB42E9E996DDF42F742BA2298"
+      },
+      "held_days": 1011.8
      }
     ]
-   },
-   "held_past": {
-    "total": 0,
-    "distinct_tokens": 0,
-    "tokens": []
    },
    "held_past_note": "closed positions; acquired:null = the ledger never saw the wallet get the token (it saw it leave, list, stake or come back), never a guess",
    "held_ever_distinct": 1,
@@ -32518,6 +32520,19 @@
      "custodian": "enterprise_staking",
      "source": "fcd:adao-collection",
      "role": "to"
+    },
+    {
+     "txhash": "39B326FE1A59CFC5AEF4E249FBEDC6111AFF104AB42E9E996DDF42F742BA2298",
+     "height": 24088317,
+     "ts": "2026-12-07T09:41:02.807563687Z",
+     "msg_index": 0,
+     "kind": "transfer",
+     "collection": "adao",
+     "token_id": "3467",
+     "from": "terra1yc8flsqnf5dj72yw3tnkf455aydfnar3ttfg3t",
+     "to": "terra1uaxwcjuswy60cvr2lknks2j6kpwpqqhnuxlvu3",
+     "source": "forward:org-nft-flows",
+     "role": "from"
     }
    ]
   },
