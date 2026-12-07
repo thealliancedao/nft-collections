@@ -4,7 +4,7 @@
  "shard": "3",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 54,
- "records": 1930,
+ "records": 1932,
  "system_addresses_excluded": 16,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -34425,8 +34425,8 @@
   "terra1uaxwcjuswy60cvr2lknks2j6kpwpqqhnuxlvu3": {
    "address": "terra1uaxwcjuswy60cvr2lknks2j6kpwpqqhnuxlvu3",
    "first_seen": "2023-06-18T16:11:53Z",
-   "last_seen": "2026-12-07T09:22:19.326493412Z",
-   "events_count": 22,
+   "last_seen": "2026-12-07T09:29:02.283478353Z",
+   "events_count": 24,
    "counts": {
     "bought": 2,
     "bids": 2,
@@ -34435,19 +34435,19 @@
     "unstakes_enterprise": 2,
     "stakes": 4,
     "unstakes": 4,
-    "claims": 2
+    "claims": 4
    },
    "holdings_now": {
     "total": 2,
     "by_state": {
-     "unstaking": 2
+     "liquid": 2
     },
     "tokens": [
      {
       "token_id": "2836",
-      "state": "unstaking",
-      "since": "2026-12-07T09:22:19.326493412Z",
-      "since_height": 24088122,
+      "state": "liquid",
+      "since": "2026-12-07T09:29:02.283478353Z",
+      "since_height": 24088192,
       "acquired": {
        "kind": "sale",
        "ts": "2023-06-18T16:11:53Z",
@@ -34468,9 +34468,9 @@
      },
      {
       "token_id": "4101",
-      "state": "unstaking",
-      "since": "2026-12-07T09:22:19.326493412Z",
-      "since_height": 24088122,
+      "state": "liquid",
+      "since": "2026-12-07T09:29:02.283478353Z",
+      "since_height": 24088192,
       "acquired": {
        "kind": "sale",
        "ts": "2023-06-18T16:12:36Z",
@@ -34874,6 +34874,34 @@
      "to": "terra1uaxwcjuswy60cvr2lknks2j6kpwpqqhnuxlvu3",
      "custodian": "daodao_voting",
      "claim_duration": "time: 1",
+     "source": "forward:org-nft-flows",
+     "role": "to"
+    },
+    {
+     "txhash": "76154BF49B9426364C500DCE236D7AE1A879FD21697F4729493CA74EAEBD4FBE",
+     "height": 24088192,
+     "ts": "2026-12-07T09:29:02.283478353Z",
+     "msg_index": 0,
+     "kind": "claim",
+     "collection": "pixel-lions",
+     "token_id": "4101",
+     "from": "terra127dehd2d6t7ynnezkxkre2w83ze0t7lmghpu6vn4y5mfmwfj5x9qqdh4sz",
+     "to": "terra1uaxwcjuswy60cvr2lknks2j6kpwpqqhnuxlvu3",
+     "custodian": "daodao_voting",
+     "source": "forward:org-nft-flows",
+     "role": "to"
+    },
+    {
+     "txhash": "76154BF49B9426364C500DCE236D7AE1A879FD21697F4729493CA74EAEBD4FBE",
+     "height": 24088192,
+     "ts": "2026-12-07T09:29:02.283478353Z",
+     "msg_index": 0,
+     "kind": "claim",
+     "collection": "pixel-lions",
+     "token_id": "2836",
+     "from": "terra127dehd2d6t7ynnezkxkre2w83ze0t7lmghpu6vn4y5mfmwfj5x9qqdh4sz",
+     "to": "terra1uaxwcjuswy60cvr2lknks2j6kpwpqqhnuxlvu3",
+     "custodian": "daodao_voting",
      "source": "forward:org-nft-flows",
      "role": "to"
     }
