@@ -8,7 +8,7 @@
   3699
  ],
  "tokens_with_records": 100,
- "records": 537,
+ "records": 538,
  "note": "every live ledger record of these tokens (superseded rows excluded), sorted; rebuilt by org-nft-flows when a token in this shard gains or re-prices a record",
  "tokens": {
   "3600": [
@@ -731,7 +731,7 @@
     "txhash": "AA4FB911E849D3F540A53F8DDD3B77EB64D8C2C9DA7E139358FD28A3E95D8F3D",
     "height": 16900197,
     "ts": "2025-08-11T04:08:48.845989662Z",
-    "msg_index": 0,
+    "msg_index": 1,
     "kind": "sale",
     "collection": "adao",
     "token_id": "3608",
@@ -767,21 +767,17 @@
     "via_offer": false,
     "auction_id": "17488",
     "source": "tla-flows/raw:16735277-17185276",
-    "repair": "buy-now-settle-1.1.4",
-    "repaired_at": "2026-09-14T01:20:59.747Z",
-    "repair_note": "sale re-derived from the raw tx with classify.js 1.1.4 (BBL buy-now = place_bid + settle in one tx); supersedes the verb-less venue_out of the same tx",
-    "usd": 63.65995253999999,
     "denom_symbol": "bLUNA",
     "denom_decimals": 6,
+    "usd": 63.65995253999999,
     "usd_basis": "price-history:2025-08-11 (LUNA×ratio(interpolated))",
-    "unit_usd": 0.25566246,
-    "usd_repriced_at": "2026-09-18T18:49:03.389Z"
+    "unit_usd": 0.25566246
    },
    {
     "txhash": "A33AD6E373F4BFBCC109B401541C9F3644062776F8BA2504F9DE3830599E7BF5",
     "height": 17499134,
     "ts": "2025-09-20T21:23:58.478117478Z",
-    "msg_index": 0,
+    "msg_index": 8,
     "kind": "stake",
     "collection": "adao",
     "token_id": "3608",
@@ -1793,7 +1789,7 @@
     "txhash": "E59E9FFF1840E426840EB6B9EA274C302D1F35424B20E7949E2992FAACDEC35A",
     "height": 20647398,
     "ts": "2026-04-21T01:21:51.951198581Z",
-    "msg_index": 0,
+    "msg_index": 3,
     "kind": "stake",
     "collection": "adao",
     "token_id": "3620",
@@ -2974,7 +2970,7 @@
     "txhash": "EB71C8AEF609D540971BE0C13E35635D1F962F3E696A308A82ACA52A92773D4A",
     "height": 17609545,
     "ts": "2025-09-28T09:10:26.812265837Z",
-    "msg_index": 0,
+    "msg_index": 1,
     "kind": "sale",
     "collection": "adao",
     "token_id": "3629",
@@ -3010,17 +3006,11 @@
     "via_offer": false,
     "auction_id": "17577",
     "source": "tla-flows/raw:17480495-17930494",
-    "repair": "buy-now-settle-1.1.4",
-    "repaired_at": "2026-09-14T01:20:59.747Z",
-    "repair_note": "sale re-derived from the raw tx with classify.js 1.1.4 (BBL buy-now = place_bid + settle in one tx); supersedes the verb-less venue_out of the same tx",
-    "usd": 59.44577738,
     "denom_symbol": "bLUNA",
     "denom_decimals": 6,
+    "usd": 59.44577738,
     "usd_basis": "price-history:2025-09-28 (LUNA×ratio(interpolated))",
-    "unit_usd": 0.22098802,
-    "usd_repriced_at": "2026-09-18T18:49:05.160Z",
-    "usd_prev": 56.82695142958691,
-    "usd_prev_basis": "bluna-usd-daily:2025-09-28"
+    "unit_usd": 0.22098802
    },
    {
     "txhash": "F35CAC83A6F3B02427CF900CDFEF915A5A04B5D86F623B0595CB9086E19022C1",
@@ -3033,10 +3023,24 @@
     "venue": "boost",
     "from": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
     "to": "terra1kj7pasyahtugajx9qud02r5jqaf60mtm7g5v9utr94rmdfftx0vqspf4at",
-    "price": null,
-    "price_reason": "msg_body_not_archived:price",
+    "price": {
+     "amount": "70000000",
+     "denom": "cw20:terra10aa3zdkrc7jwuf8ekl3zq7e7m42vmzqehcmu74e4egc7xkm5kr2s0muyst"
+    },
     "listing_id": "446",
-    "source": "tla-flows/raw:17480495-17930494"
+    "source": "tla-flows/raw:17480495-17930494",
+    "denom_symbol": "SOLID",
+    "denom_decimals": 6,
+    "usd": 68.1234645,
+    "usd_basis": "price-history:2025-10-08 (coingecko)",
+    "unit_usd": 0.97319235,
+    "repaired_by": "classify-1.1.6",
+    "repaired_fields": [
+     "price",
+     "usd",
+     "price_reason"
+    ],
+    "repaired_at": "2026-09-19T19:51:33.858Z"
    },
    {
     "txhash": "21E462016678FA7702360591F443A325A4AF05F3E2F2EAA62F49D005B83F1CA3",
@@ -3058,7 +3062,7 @@
     "txhash": "789EC9D779AF323D294DB6CB9FC18EE27BA887D338896BFF0DF59F5B79FDC2E5",
     "height": 20126345,
     "ts": "2026-03-17T05:05:11.15008446Z",
-    "msg_index": 0,
+    "msg_index": 6,
     "kind": "stake",
     "collection": "adao",
     "token_id": "3629",
@@ -3574,7 +3578,7 @@
     "txhash": "94D707AEABBC2C56C729340A131D22F2B3CA0E92F3C58283C5A1C6F60ECEDD40",
     "height": 16663995,
     "ts": "2025-07-26T01:09:55.42938009Z",
-    "msg_index": 0,
+    "msg_index": 2,
     "kind": "stake",
     "collection": "adao",
     "token_id": "3638",
@@ -7262,6 +7266,20 @@
     "to": "terra1c57ur376szdv8rtes6sa9nst4k536dynunksu8tx5zu4z5u3am6qmvqx47",
     "custodian": "daodao_voting",
     "source": "tla-flows/raw:16327439-16777438"
+   },
+   {
+    "txhash": "2AC744BE52595ABDB4A909E3E789877F45CCFD1548D89EFB14F8DBA404951BB5",
+    "height": 24088055,
+    "ts": "2026-12-07T09:15:47.436077156Z",
+    "msg_index": 0,
+    "kind": "unstake",
+    "collection": "adao",
+    "token_id": "3671",
+    "from": "terra1c57ur376szdv8rtes6sa9nst4k536dynunksu8tx5zu4z5u3am6qmvqx47",
+    "to": "terra1w7at930k5t3axzgu94txh8lpwftp7nvm3x5l9k",
+    "custodian": "daodao_voting",
+    "claim_duration": "time: 604800",
+    "source": "forward:org-nft-flows"
    }
   ],
   "3672": [
