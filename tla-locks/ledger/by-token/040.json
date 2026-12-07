@@ -7,8 +7,8 @@
   4000,
   4099
  ],
- "tokens_with_records": 12,
- "records": 20,
+ "tokens_with_records": 13,
+ "records": 22,
  "note": "every live ledger record of these tokens (superseded rows excluded), sorted; rebuilt by org-nft-flows when a token in this shard gains or re-prices a record",
  "tokens": {
   "4000": [
@@ -234,6 +234,35 @@
     "lock": {
      "fixed_power": "1049823887805",
      "voting_power": "9448414990245",
+     "lock_end": "permanent",
+     "asset": null
+    },
+    "source": "forward:org-nft-flows"
+   },
+   {
+    "txhash": "CA881E3C2AACCFE41FC86CA6F9CA63349FC189015B91A94D2D710F5BE2602159",
+    "height": 24087273,
+    "ts": "2026-12-07T08:00:30.365934653Z",
+    "msg_index": 0,
+    "kind": "lock_merge",
+    "collection": "tla-locks",
+    "token_id": "4000",
+    "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "lineage": {
+     "from_ids": [
+      "4000",
+      "4012"
+     ],
+     "to_ids": [
+      "4000"
+     ],
+     "burned": [
+      "4012"
+     ]
+    },
+    "lock": {
+     "fixed_power": "1049888757629",
+     "voting_power": "9448998818661",
      "lock_end": "permanent",
      "asset": null
     },
@@ -580,6 +609,38 @@
     "token_id": "4011",
     "from": "terra1529udnr992z5qc856t5ng0hx6ay4jxjry47mxx",
     "to": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "source": "forward:org-nft-flows"
+   }
+  ],
+  "4012": [
+   {
+    "txhash": "DA2BFFA982FE76E9CC301C4772396F803F7DC4CA90C74197FD41BFED60007A94",
+    "height": 24087271,
+    "ts": "2026-12-07T08:00:18.791166659Z",
+    "msg_index": 0,
+    "kind": "lock_migrate",
+    "collection": "tla-locks",
+    "token_id": "4012",
+    "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "lineage": {
+     "from_ids": [
+      "4011"
+     ],
+     "to_ids": [
+      "4012"
+     ]
+    },
+    "migrate": {
+     "amount_before": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct:1074955",
+     "fixed_power_before": "2695091",
+     "into": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:825128"
+    },
+    "lock": {
+     "fixed_power": "2616330",
+     "voting_power": "23546970",
+     "lock_end": "permanent",
+     "asset": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:825128"
+    },
     "source": "forward:org-nft-flows"
    }
   ]
