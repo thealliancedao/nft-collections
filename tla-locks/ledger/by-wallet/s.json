@@ -4,7 +4,7 @@
  "shard": "s",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 14,
- "records": 595,
+ "records": 596,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -16676,13 +16676,13 @@
   "terra1xjusp8m8vzj9lgzj9guddfdfmsxaz8mhukmc6ffyvzc89usqjvts09nxcs": {
    "address": "terra1xjusp8m8vzj9lgzj9guddfdfmsxaz8mhukmc6ffyvzc89usqjvts09nxcs",
    "first_seen": "2026-10-14T03:06:46.317250786Z",
-   "last_seen": "2026-11-29T11:11:27.012372549Z",
-   "events_count": 19,
+   "last_seen": "2026-12-10T17:59:48.068736304Z",
+   "events_count": 20,
    "counts": {
     "locks_created": 1,
     "locks_received": 6,
     "lock_merges": 6,
-    "lock_adds": 6
+    "lock_adds": 7
    },
    "holdings_now": {
     "total": 1,
@@ -17292,6 +17292,33 @@
      "usd": 1311.1963246327832,
      "usd_basis": "price-history:2026-11-29 (tla)",
      "unit_usd": 0.07505084068255301,
+     "role": "from"
+    },
+    {
+     "txhash": "D3579575FA41818ADFCE3223DCE66376F8505756DDFF9048662CBF3E23399E21",
+     "height": 24137627,
+     "ts": "2026-12-10T17:59:48.068736304Z",
+     "msg_index": 0,
+     "kind": "lock_add",
+     "collection": "tla-locks",
+     "from": "terra1xjusp8m8vzj9lgzj9guddfdfmsxaz8mhukmc6ffyvzc89usqjvts09nxcs",
+     "price": {
+      "amount": "500000000",
+      "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+     },
+     "lock": {
+      "fixed_power": "112183662407",
+      "voting_power": "1009652961663",
+      "lock_end": "permanent",
+      "asset": null
+     },
+     "token_id": "3098",
+     "token_id_from": "metadata_changed",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "ampLUNA",
+     "denom_decimals": 6,
+     "usd": null,
+     "usd_reason": "price_history_month_missing:2026/12",
      "role": "from"
     }
    ]
