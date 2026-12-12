@@ -4,7 +4,7 @@
  "shard": "9",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 3,
- "records": 776,
+ "records": 777,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -54,13 +54,13 @@
   "terra13aae4futz6jk7hmdv0gwm2xs6p4nxv4xwz5tc0c2vt4960u4j6jqpqmye9": {
    "address": "terra13aae4futz6jk7hmdv0gwm2xs6p4nxv4xwz5tc0c2vt4960u4j6jqpqmye9",
    "first_seen": "2025-08-07T14:07:19.639930225Z",
-   "last_seen": "2026-12-11T10:00:55.689094694Z",
-   "events_count": 739,
+   "last_seen": "2026-12-12T10:00:49.7285433Z",
+   "events_count": 740,
    "counts": {
     "locks_created": 1,
     "locks_received": 44,
     "lock_merges": 44,
-    "lock_adds": 650
+    "lock_adds": 651
    },
    "holdings_now": {
     "total": 1,
@@ -21040,6 +21040,33 @@
      "usd_basis": "price-history:2026-12-11 (tla)",
      "unit_usd": 0.0771753855165011,
      "usd_repriced_at": "2026-12-11T11:44:33.335Z",
+     "role": "from"
+    },
+    {
+     "txhash": "3EDCE897A8DD06FE6D92323A6B208D6FBBCB92B3DBD2553092D659235FCB9890",
+     "height": 24161798,
+     "ts": "2026-12-12T10:00:49.7285433Z",
+     "msg_index": 0,
+     "kind": "lock_add",
+     "collection": "tla-locks",
+     "from": "terra13aae4futz6jk7hmdv0gwm2xs6p4nxv4xwz5tc0c2vt4960u4j6jqpqmye9",
+     "price": {
+      "amount": "11646684",
+      "denom": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490"
+     },
+     "lock": {
+      "fixed_power": "798802854400",
+      "voting_power": "7189225689600",
+      "lock_end": "permanent",
+      "asset": null
+     },
+     "token_id": "748",
+     "token_id_from": "metadata_changed",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "arbLUNA",
+     "denom_decimals": 6,
+     "usd": null,
+     "usd_reason": "price_history_month_missing:2026/12",
      "role": "from"
     }
    ]
