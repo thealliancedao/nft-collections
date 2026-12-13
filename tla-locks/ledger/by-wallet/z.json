@@ -4,7 +4,7 @@
  "shard": "z",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 12,
- "records": 1365,
+ "records": 1368,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -11436,13 +11436,13 @@
   "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz": {
    "address": "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz",
    "first_seen": "2025-08-12T12:35:59.811123252Z",
-   "last_seen": "2026-12-13T10:05:32.80909341Z",
-   "events_count": 897,
+   "last_seen": "2026-12-13T13:16:05.817157315Z",
+   "events_count": 900,
    "counts": {
     "locks_created": 1,
-    "locks_received": 46,
-    "lock_merges": 46,
-    "lock_adds": 804
+    "locks_received": 47,
+    "lock_merges": 47,
+    "lock_adds": 805
    },
    "holdings_now": {
     "total": 1,
@@ -11474,8 +11474,8 @@
     ]
    },
    "held_past": {
-    "total": 46,
-    "distinct_tokens": 46,
+    "total": 47,
+    "distinct_tokens": 47,
     "tokens": [
      {
       "token_id": "758",
@@ -12258,11 +12258,28 @@
        "note": "merged into 754"
       },
       "held_days": 0
+     },
+     {
+      "token_id": "4038",
+      "acquired": {
+       "kind": "lock_transfer",
+       "ts": "2026-12-13T13:15:42.396475709Z",
+       "height": 24178781,
+       "txhash": "EC0943FA4C75F0403199F84A06F82357EE07B1B349608B643E7D62F67AC4180F"
+      },
+      "released": {
+       "kind": "lock_merge",
+       "ts": "2026-12-13T13:15:42.396475709Z",
+       "height": 24178781,
+       "txhash": "EC0943FA4C75F0403199F84A06F82357EE07B1B349608B643E7D62F67AC4180F",
+       "note": "merged into 754"
+      },
+      "held_days": 0
      }
     ]
    },
    "held_past_note": "closed positions; acquired:null = the ledger never saw the wallet get the token (it saw it leave, list, stake or come back), never a guess",
-   "held_ever_distinct": 47,
+   "held_ever_distinct": 48,
    "realized": {
     "round_trips": 0,
     "usd": {
@@ -36881,6 +36898,76 @@
      "usd_basis": "price-history:2026-12-13 (tla)",
      "unit_usd": 0.0678322019624168,
      "usd_repriced_at": "2026-12-13T11:44:37.339Z",
+     "role": "from"
+    },
+    {
+     "txhash": "EC0943FA4C75F0403199F84A06F82357EE07B1B349608B643E7D62F67AC4180F",
+     "height": 24178781,
+     "ts": "2026-12-13T13:15:42.396475709Z",
+     "msg_index": 0,
+     "kind": "lock_merge",
+     "collection": "tla-locks",
+     "token_id": "754",
+     "from": "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz",
+     "lineage": {
+      "from_ids": [
+       "754",
+       "4038"
+      ],
+      "to_ids": [
+       "754"
+      ],
+      "burned": [
+       "4038"
+      ]
+     },
+     "lock": {
+      "fixed_power": "181012656096",
+      "voting_power": "1629113904864",
+      "lock_end": "permanent",
+      "asset": null
+     },
+     "source": "forward:org-nft-flows",
+     "role": "from"
+    },
+    {
+     "txhash": "EC0943FA4C75F0403199F84A06F82357EE07B1B349608B643E7D62F67AC4180F",
+     "height": 24178781,
+     "ts": "2026-12-13T13:15:42.396475709Z",
+     "msg_index": 0,
+     "kind": "lock_transfer",
+     "collection": "tla-locks",
+     "token_id": "4038",
+     "from": "terra1xz9j7zwupwnky5hu4zpvp6wdw053vh6j6s8943",
+     "to": "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz",
+     "source": "forward:org-nft-flows",
+     "role": "to"
+    },
+    {
+     "txhash": "9AA864D73D32D746C21D1AF054C952DC56409D7BC05219FA0C39C3B15D7F4566",
+     "height": 24178785,
+     "ts": "2026-12-13T13:16:05.817157315Z",
+     "msg_index": 0,
+     "kind": "lock_add",
+     "collection": "tla-locks",
+     "from": "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz",
+     "price": {
+      "amount": "3007713",
+      "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+     },
+     "lock": {
+      "fixed_power": "181020240674",
+      "voting_power": "1629182166066",
+      "lock_end": "permanent",
+      "asset": null
+     },
+     "token_id": "754",
+     "token_id_from": "metadata_changed",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "ampLUNA",
+     "denom_decimals": 6,
+     "usd": null,
+     "usd_reason": "price_history_month_missing:2026/12",
      "role": "from"
     }
    ]
