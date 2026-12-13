@@ -4,7 +4,7 @@
  "shard": "z",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 12,
- "records": 1362,
+ "records": 1364,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -36859,8 +36859,8 @@
   "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz": {
    "address": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
    "first_seen": "2024-08-29T21:50:22Z",
-   "last_seen": "2026-12-02T19:13:41.806663151Z",
-   "events_count": 88,
+   "last_seen": "2026-12-13T07:08:58.053496397Z",
+   "events_count": 90,
    "counts": {
     "locks_created": 5,
     "lock_adds": 62,
@@ -36868,9 +36868,9 @@
     "locks_sent": 6
    },
    "holdings_now": {
-    "total": 1,
+    "total": 3,
     "by_state": {
-     "locked": 1
+     "locked": 3
     },
     "tokens": [
      {
@@ -36891,6 +36891,32 @@
         "usd": 8.485534805695588,
         "usd_basis": "price-history:2026-12-02 (tla)"
        }
+      },
+      "broken": false
+     },
+     {
+      "token_id": "4032",
+      "state": "locked",
+      "since": "2026-12-13T07:08:47.970045584Z",
+      "since_height": 24174974,
+      "acquired": {
+       "kind": "lock_split",
+       "ts": "2026-12-13T07:08:47.970045584Z",
+       "height": 24174974,
+       "txhash": "497DFFABC90804F7EB7BE6112CBD4905EAF3B74CAB3F6BFCA7419DD5E0D40C57"
+      },
+      "broken": false
+     },
+     {
+      "token_id": "4033",
+      "state": "locked",
+      "since": "2026-12-13T07:08:58.053496397Z",
+      "since_height": 24174976,
+      "acquired": {
+       "kind": "lock_split",
+       "ts": "2026-12-13T07:08:58.053496397Z",
+       "height": 24174976,
+       "txhash": "FC7E691F82C381713F0FBA03A4457563E6D8EA0696925D862ADC2B3B4413FEB5"
       },
       "broken": false
      }
@@ -37133,7 +37159,7 @@
     ]
    },
    "held_past_note": "closed positions; acquired:null = the ledger never saw the wallet get the token (it saw it leave, list, stake or come back), never a guess",
-   "held_ever_distinct": 13,
+   "held_ever_distinct": 15,
    "realized": {
     "round_trips": 0,
     "usd": {
@@ -39513,6 +39539,60 @@
      "unit_usd": 0.07605082910748899,
      "usd_repriced_at": "2026-12-02T20:45:05.780Z",
      "role": "from"
+    },
+    {
+     "txhash": "497DFFABC90804F7EB7BE6112CBD4905EAF3B74CAB3F6BFCA7419DD5E0D40C57",
+     "height": 24174974,
+     "ts": "2026-12-13T07:08:47.970045584Z",
+     "msg_index": 0,
+     "kind": "lock_split",
+     "collection": "tla-locks",
+     "token_id": "4032",
+     "to": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+     "lineage": {
+      "from_ids": [
+       "3098"
+      ],
+      "to_ids": [
+       "4032"
+      ],
+      "source_unknown": "msg body not archived — parent id from wasm-metadata_changed"
+     },
+     "lock": {
+      "fixed_power": "109599723247",
+      "voting_power": "986397509223",
+      "lock_end": "permanent",
+      "asset": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct:7442116267"
+     },
+     "source": "forward:org-nft-flows",
+     "role": "to"
+    },
+    {
+     "txhash": "FC7E691F82C381713F0FBA03A4457563E6D8EA0696925D862ADC2B3B4413FEB5",
+     "height": 24174976,
+     "ts": "2026-12-13T07:08:58.053496397Z",
+     "msg_index": 0,
+     "kind": "lock_split",
+     "collection": "tla-locks",
+     "token_id": "4033",
+     "to": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+     "lineage": {
+      "from_ids": [
+       "3099"
+      ],
+      "to_ids": [
+       "4033"
+      ],
+      "source_unknown": "msg body not archived — parent id from wasm-metadata_changed"
+     },
+     "lock": {
+      "fixed_power": "209295990",
+      "voting_power": "1883663910",
+      "lock_end": "permanent",
+      "asset": "cw20:terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490:607683871"
+     },
+     "source": "forward:org-nft-flows",
+     "role": "to"
     }
    ]
   },
