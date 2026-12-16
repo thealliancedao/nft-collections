@@ -4,7 +4,7 @@
  "shard": "d",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 45,
- "records": 2448,
+ "records": 2450,
  "system_addresses_excluded": 16,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -7303,8 +7303,8 @@
   "terra174jqm68e3mp28gwcqxu5q4vvdyjujefl7pxf8d": {
    "address": "terra174jqm68e3mp28gwcqxu5q4vvdyjujefl7pxf8d",
    "first_seen": "2023-06-09T22:24:28Z",
-   "last_seen": "2025-07-22T06:26:27.189043242Z",
-   "events_count": 215,
+   "last_seen": "2026-12-16T06:41:32.742741037Z",
+   "events_count": 218,
    "counts": {
     "minted": 12,
     "listings": 31,
@@ -7318,12 +7318,12 @@
     "stakes": 18,
     "unstakes": 18,
     "claims": 18,
-    "sold": 13
+    "sold": 16
    },
    "holdings_now": {
-    "total": 6,
+    "total": 3,
     "by_state": {
-     "listed:bbl": 6
+     "listed:bbl": 3
     },
     "tokens": [
      {
@@ -7343,73 +7343,6 @@
         "symbol": "LUNA",
         "decimals": 6,
         "usd": 33.50517564315864,
-        "usd_basis": null
-       }
-      },
-      "broken": false,
-      "claim_duration": "time: 1"
-     },
-     {
-      "token_id": "568",
-      "state": "listed:bbl",
-      "since": "2024-12-03T21:08:11Z",
-      "since_height": 13235466,
-      "acquired": {
-       "kind": "sale",
-       "ts": "2023-06-14T11:57:17Z",
-       "height": 5505912,
-       "txhash": "F5A12A3D2D7876F4F844557E268D228D66D6C6D062CAB7D6C4D870784C558247",
-       "venue": "bbl",
-       "price": {
-        "amount": "43000000",
-        "denom": "uluna",
-        "symbol": "LUNA",
-        "decimals": 6,
-        "usd": 26.194955502833114,
-        "usd_basis": null
-       }
-      },
-      "broken": false,
-      "claim_duration": "time: 1"
-     },
-     {
-      "token_id": "1455",
-      "state": "listed:bbl",
-      "since": "2024-12-03T21:09:16Z",
-      "since_height": 13235477,
-      "acquired": {
-       "kind": "mint_purchase",
-       "ts": "2023-06-10T23:11:00Z",
-       "height": 5455287,
-       "txhash": "1729120A9A4EBCF06D42529384838FDD76B8F5F9C8A132A2966A3FC09D012D47",
-       "price": {
-        "amount": "12000000",
-        "denom": "uluna",
-        "symbol": "LUNA",
-        "decimals": 6,
-        "usd": 9.052180136563218,
-        "usd_basis": null
-       }
-      },
-      "broken": false,
-      "claim_duration": "time: 1"
-     },
-     {
-      "token_id": "2412",
-      "state": "listed:bbl",
-      "since": "2024-12-03T21:12:34Z",
-      "since_height": 13235511,
-      "acquired": {
-       "kind": "mint_purchase",
-       "ts": "2023-06-10T23:11:00Z",
-       "height": 5455287,
-       "txhash": "1729120A9A4EBCF06D42529384838FDD76B8F5F9C8A132A2966A3FC09D012D47",
-       "price": {
-        "amount": "12000000",
-        "denom": "uluna",
-        "symbol": "LUNA",
-        "decimals": 6,
-        "usd": 9.052180136563218,
         "usd_basis": null
        }
       },
@@ -7463,8 +7396,8 @@
     ]
    },
    "held_past": {
-    "total": 13,
-    "distinct_tokens": 13,
+    "total": 16,
+    "distinct_tokens": 16,
     "tokens": [
      {
       "token_id": "4742",
@@ -7964,16 +7897,131 @@
        "token": null,
        "note": "bought in LUNA, sold in bLUNA — no single-token basis"
       }
+     },
+     {
+      "token_id": "1455",
+      "acquired": {
+       "kind": "mint_purchase",
+       "ts": "2023-06-10T23:11:00Z",
+       "height": 5455287,
+       "txhash": "1729120A9A4EBCF06D42529384838FDD76B8F5F9C8A132A2966A3FC09D012D47",
+       "price": {
+        "amount": "12000000",
+        "denom": "uluna",
+        "symbol": "LUNA",
+        "decimals": 6,
+        "usd": 9.052180136563218,
+        "usd_basis": null
+       }
+      },
+      "released": {
+       "kind": "sale",
+       "ts": "2026-12-16T06:36:26.615696303Z",
+       "height": 24219508,
+       "txhash": "D486FB1FB0EB92923F9EA883F1D27E3F93381CC37F7AFAA9D5BDE138F4626209",
+       "venue": "bbl",
+       "price": {
+        "amount": "97000000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml",
+        "symbol": "bLUNA",
+        "decimals": 6,
+        "usd": 4.463103522901104,
+        "usd_basis": "price-history:2026-12-16 (tla)"
+       }
+      },
+      "held_days": 1284.3,
+      "pnl": {
+       "usd": -4.59,
+       "token": null,
+       "note": "bought in LUNA, sold in bLUNA — no single-token basis"
+      }
+     },
+     {
+      "token_id": "568",
+      "acquired": {
+       "kind": "sale",
+       "ts": "2023-06-14T11:57:17Z",
+       "height": 5505912,
+       "txhash": "F5A12A3D2D7876F4F844557E268D228D66D6C6D062CAB7D6C4D870784C558247",
+       "venue": "bbl",
+       "price": {
+        "amount": "43000000",
+        "denom": "uluna",
+        "symbol": "LUNA",
+        "decimals": 6,
+        "usd": 26.194955502833114,
+        "usd_basis": null
+       }
+      },
+      "released": {
+       "kind": "sale",
+       "ts": "2026-12-16T06:37:01.706083494Z",
+       "height": 24219514,
+       "txhash": "6D86BB6DAB045BDF48CDA283EFC55B309703FCDD06EF3F8374E06A6186B9B03E",
+       "venue": "bbl",
+       "price": {
+        "amount": "99000000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml",
+        "symbol": "bLUNA",
+        "decimals": 6,
+        "usd": 4.555126275950611,
+        "usd_basis": "price-history:2026-12-16 (tla)"
+       }
+      },
+      "held_days": 1280.8,
+      "pnl": {
+       "usd": -21.64,
+       "token": null,
+       "note": "bought in LUNA, sold in bLUNA — no single-token basis"
+      }
+     },
+     {
+      "token_id": "2412",
+      "acquired": {
+       "kind": "mint_purchase",
+       "ts": "2023-06-10T23:11:00Z",
+       "height": 5455287,
+       "txhash": "1729120A9A4EBCF06D42529384838FDD76B8F5F9C8A132A2966A3FC09D012D47",
+       "price": {
+        "amount": "12000000",
+        "denom": "uluna",
+        "symbol": "LUNA",
+        "decimals": 6,
+        "usd": 9.052180136563218,
+        "usd_basis": null
+       }
+      },
+      "released": {
+       "kind": "sale",
+       "ts": "2026-12-16T06:41:32.742741037Z",
+       "height": 24219561,
+       "txhash": "8D575C6278D9764B331A7EE52C4E14BCD341D54E6D0F49B0903D23BEF4D8E688",
+       "venue": "bbl",
+       "price": {
+        "amount": "125000000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml",
+        "symbol": "bLUNA",
+        "decimals": 6,
+        "usd": 5.751422065594206,
+        "usd_basis": "price-history:2026-12-16 (tla)"
+       }
+      },
+      "held_days": 1284.3,
+      "pnl": {
+       "usd": -3.3,
+       "token": null,
+       "note": "bought in LUNA, sold in bLUNA — no single-token basis"
+      }
      }
     ]
    },
    "held_past_note": "closed positions; acquired:null = the ledger never saw the wallet get the token (it saw it leave, list, stake or come back), never a guess",
    "held_ever_distinct": 19,
    "realized": {
-    "round_trips": 13,
+    "round_trips": 16,
     "usd": {
-     "priced": 13,
-     "total": 105.41
+     "priced": 16,
+     "total": 75.88
     },
     "luna": {
      "priced": 0,
@@ -12160,6 +12208,147 @@
      "usd": 20.5697282,
      "usd_basis": "price-history:2025-07-22 (LUNA×ratio(interpolated))",
      "unit_usd": 0.29385326,
+     "role": "from"
+    },
+    {
+     "txhash": "D486FB1FB0EB92923F9EA883F1D27E3F93381CC37F7AFAA9D5BDE138F4626209",
+     "height": 24219508,
+     "ts": "2026-12-16T06:36:26.615696303Z",
+     "msg_index": 1,
+     "kind": "sale",
+     "collection": "pixel-lions",
+     "token_id": "1455",
+     "venue": "bbl",
+     "from": "terra174jqm68e3mp28gwcqxu5q4vvdyjujefl7pxf8d",
+     "to": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+     "price": {
+      "amount": "97000000",
+      "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+     },
+     "split": {
+      "legs": [
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra1jgk8dhtv0qf5s08jxrwecf4a04hdmeznqpty75",
+        "amount": "1940000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       },
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra10gdhgzt4hwj7gsdzf90xmttqa4hgm52awdpmmx",
+        "amount": "4850000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       },
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra174jqm68e3mp28gwcqxu5q4vvdyjujefl7pxf8d",
+        "amount": "90210000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       }
+      ]
+     },
+     "via_offer": false,
+     "auction_id": "15751",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "bLUNA",
+     "denom_decimals": 6,
+     "usd": 4.463103522901104,
+     "usd_basis": "price-history:2026-12-16 (tla)",
+     "unit_usd": 0.04601137652475365,
+     "role": "from"
+    },
+    {
+     "txhash": "6D86BB6DAB045BDF48CDA283EFC55B309703FCDD06EF3F8374E06A6186B9B03E",
+     "height": 24219514,
+     "ts": "2026-12-16T06:37:01.706083494Z",
+     "msg_index": 1,
+     "kind": "sale",
+     "collection": "pixel-lions",
+     "token_id": "568",
+     "venue": "bbl",
+     "from": "terra174jqm68e3mp28gwcqxu5q4vvdyjujefl7pxf8d",
+     "to": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+     "price": {
+      "amount": "99000000",
+      "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+     },
+     "split": {
+      "legs": [
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra1jgk8dhtv0qf5s08jxrwecf4a04hdmeznqpty75",
+        "amount": "1980000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       },
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra10gdhgzt4hwj7gsdzf90xmttqa4hgm52awdpmmx",
+        "amount": "4950000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       },
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra174jqm68e3mp28gwcqxu5q4vvdyjujefl7pxf8d",
+        "amount": "92070000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       }
+      ]
+     },
+     "via_offer": false,
+     "auction_id": "15749",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "bLUNA",
+     "denom_decimals": 6,
+     "usd": 4.555126275950611,
+     "usd_basis": "price-history:2026-12-16 (tla)",
+     "unit_usd": 0.04601137652475365,
+     "role": "from"
+    },
+    {
+     "txhash": "8D575C6278D9764B331A7EE52C4E14BCD341D54E6D0F49B0903D23BEF4D8E688",
+     "height": 24219561,
+     "ts": "2026-12-16T06:41:32.742741037Z",
+     "msg_index": 1,
+     "kind": "sale",
+     "collection": "pixel-lions",
+     "token_id": "2412",
+     "venue": "bbl",
+     "from": "terra174jqm68e3mp28gwcqxu5q4vvdyjujefl7pxf8d",
+     "to": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+     "price": {
+      "amount": "125000000",
+      "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+     },
+     "split": {
+      "legs": [
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra1jgk8dhtv0qf5s08jxrwecf4a04hdmeznqpty75",
+        "amount": "2500000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       },
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra10gdhgzt4hwj7gsdzf90xmttqa4hgm52awdpmmx",
+        "amount": "6250000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       },
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra174jqm68e3mp28gwcqxu5q4vvdyjujefl7pxf8d",
+        "amount": "116250000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       }
+      ]
+     },
+     "via_offer": false,
+     "auction_id": "15756",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "bLUNA",
+     "denom_decimals": 6,
+     "usd": 5.751422065594206,
+     "usd_basis": "price-history:2026-12-16 (tla)",
+     "unit_usd": 0.04601137652475365,
      "role": "from"
     }
    ]
@@ -26900,7 +27089,7 @@
    "address": "terra1lz5pgjwzky00mva2dxd6evvxy7ramr4qujd9dd",
    "first_seen": "2023-06-20T01:12:07Z",
    "last_seen": "2026-01-06T02:45:00.165174557Z",
-   "events_count": 791,
+   "events_count": 789,
    "counts": {
     "transfers_in": 152,
     "transfers_out": 170,
@@ -26911,13 +27100,13 @@
     "listings": 113,
     "delists": 104,
     "sold": 9,
-    "gap_closed": 2
+    "gap_closed": 3
    },
    "holdings_now": {
-    "total": 10,
+    "total": 9,
     "by_state": {
-     "staked_enterprise": 6,
-     "liquid": 4
+     "staked_enterprise": 4,
+     "liquid": 5
     },
     "tokens": [
      {
@@ -26960,6 +27149,19 @@
       "broken": false
      },
      {
+      "token_id": "2485",
+      "state": "liquid",
+      "since": "2023-08-17T22:36:19Z",
+      "since_height": 6430553,
+      "acquired": {
+       "kind": "transfer",
+       "ts": "2023-08-12T20:14:43Z",
+       "height": 6357001,
+       "txhash": "C46597A7E86D46544FE182258D60BD571C3FE337AF0042BD0A7FDC82D091336C"
+      },
+      "broken": false
+     },
+     {
       "token_id": "3409",
       "state": "liquid",
       "since": "2026-01-06T02:45:00.165174557Z",
@@ -26969,32 +27171,6 @@
        "ts": "2024-03-17T16:02:28Z",
        "height": 9489143,
        "txhash": "C9150606F25D163DA80BEEB11897C926CF691D5F162BE48843E0CD4A18032429"
-      },
-      "broken": false
-     },
-     {
-      "token_id": "3660",
-      "state": "staked_enterprise",
-      "since": "2023-11-24T23:36:05Z",
-      "since_height": 7857864,
-      "acquired": {
-       "kind": "transfer",
-       "ts": "2023-08-08T01:28:50Z",
-       "height": 6288322,
-       "txhash": "EAAB73940DF194F640028F23C642A5B7FA530040526071E228112F6BCF1EEFA0"
-      },
-      "broken": false
-     },
-     {
-      "token_id": "3930",
-      "state": "staked_enterprise",
-      "since": "2023-11-24T23:41:57Z",
-      "since_height": 7857924,
-      "acquired": {
-       "kind": "transfer",
-       "ts": "2023-08-12T20:14:43Z",
-       "height": 6357001,
-       "txhash": "C46597A7E86D46544FE182258D60BD571C3FE337AF0042BD0A7FDC82D091336C"
       },
       "broken": false
      },
@@ -27062,8 +27238,8 @@
     ]
    },
    "held_past": {
-    "total": 103,
-    "distinct_tokens": 95,
+    "total": 104,
+    "distinct_tokens": 96,
     "tokens": [
      {
       "token_id": "3821",
@@ -28825,7 +29001,7 @@
       "held_days": 6.1
      },
      {
-      "token_id": "2485",
+      "token_id": "3930",
       "acquired": {
        "kind": "transfer",
        "ts": "2023-08-12T20:14:43Z",
@@ -28834,12 +29010,29 @@
       },
       "released": {
        "kind": "gap",
-       "ts": "2023-09-02T04:21:48Z",
-       "height": 6649852,
-       "txhash": "524E99A5388C06CCC37A5F159C348190CCC7E080F3638BD0670CF6F47CE8DA68",
-       "note": "next seen with terra1wpg32jhp3qnaguyayy6phxhz3kpv2c6reg9lta (transfer from terra1655tux08qla5rsl7w55xwx9nu4km9wuguy90ghqjxmcuh0c3zksq6jae9v); the leg out of this wallet is not in the ledger"
+       "ts": "2023-08-23T00:30:51Z",
+       "height": 6503745,
+       "txhash": "F27379C5679D13C05A8A06DDD45BEE07DA21BCE1FD20E1674F1FC8FAE4B07A0B",
+       "note": "next seen with terra1r8w7rvsg6j2c22jdq0jp02cgyspa7r5hzc95zk (transfer from terra1655tux08qla5rsl7w55xwx9nu4km9wuguy90ghqjxmcuh0c3zksq6jae9v); the leg out of this wallet is not in the ledger"
       },
-      "held_days": 20.3
+      "held_days": 10.2
+     },
+     {
+      "token_id": "3660",
+      "acquired": {
+       "kind": "transfer",
+       "ts": "2023-08-08T01:28:50Z",
+       "height": 6288322,
+       "txhash": "EAAB73940DF194F640028F23C642A5B7FA530040526071E228112F6BCF1EEFA0"
+      },
+      "released": {
+       "kind": "gap",
+       "ts": "2023-09-08T03:47:00Z",
+       "height": 6735717,
+       "txhash": "2F8F721BEF8035AC1194BB6C388BA97E771800C77D29E063D2B38B5DA56A0620",
+       "note": "next seen with terra1r8w7rvsg6j2c22jdq0jp02cgyspa7r5hzc95zk (transfer from terra1655tux08qla5rsl7w55xwx9nu4km9wuguy90ghqjxmcuh0c3zksq6jae9v); the leg out of this wallet is not in the ledger"
+      },
+      "held_days": 31.1
      },
      {
       "token_id": "1548",
@@ -28974,23 +29167,6 @@
       "held_days": 77.7
      },
      {
-      "token_id": "3280",
-      "acquired": {
-       "kind": "transfer",
-       "ts": "2023-08-12T20:14:43Z",
-       "height": 6357001,
-       "txhash": "C46597A7E86D46544FE182258D60BD571C3FE337AF0042BD0A7FDC82D091336C"
-      },
-      "released": {
-       "kind": "gap",
-       "ts": "2024-02-02T21:38:24Z",
-       "height": 8860814,
-       "txhash": "1E15471DDE6768CE835F00ED9B83CACB4B1D865CE9E882547B3F4BDE2F0AAF6C",
-       "note": "next seen with terra1mghsnv4k45ajy5n5xxf8rdvu6fsdke0q8kwndh (sale from terra1rr0mlysgrclyhl0mau2uhjsftjtwm9j3g8tan8); the leg out of this wallet is not in the ledger"
-      },
-      "held_days": 174.1
-     },
-     {
       "token_id": "3409",
       "acquired": {
        "kind": "transfer",
@@ -29121,6 +29297,23 @@
        }
       },
       "held_days": 240
+     },
+     {
+      "token_id": "3280",
+      "acquired": {
+       "kind": "transfer",
+       "ts": "2023-08-12T20:14:43Z",
+       "height": 6357001,
+       "txhash": "C46597A7E86D46544FE182258D60BD571C3FE337AF0042BD0A7FDC82D091336C"
+      },
+      "released": {
+       "kind": "gap",
+       "ts": "2024-10-06T15:26:00Z",
+       "height": 12386555,
+       "txhash": "849515FD5AAB57B282F9CB6A67CD3B34A84C0A72C96AF51C2267CCA8DF318D94",
+       "note": "next seen with terra1gedunjdcgnmz5uu8mdc0x0y8jlsajfmfrt9q6n (transfer from terra1mghsnv4k45ajy5n5xxf8rdvu6fsdke0q8kwndh); the leg out of this wallet is not in the ledger"
+      },
+      "held_days": 420.8
      },
      {
       "token_id": "359",
@@ -40746,34 +40939,6 @@
      "role": "holder"
     },
     {
-     "txhash": "4369CB170E4CB7F9DC4C91B248435BBA974028FB28604536C446965A833A14FD",
-     "height": 7857864,
-     "ts": "2023-11-24T23:36:05Z",
-     "msg_index": 0,
-     "kind": "stake_enterprise",
-     "collection": "pixel-lions",
-     "token_id": "3660",
-     "from": "terra1exj6fxvrg6xuukgx4l90ujg3vh6420540mdr6scrj62u2shk33sqnp0stl",
-     "to": "terra1qcmnsdfdx8fj2mykmxtk7nk5gd35gsduz4krpx8ga6p9v5x5p6wsc5g06l",
-     "custodian": "enterprise_staking",
-     "source": "fcd:pixel-collection",
-     "role": "holder"
-    },
-    {
-     "txhash": "07145C11B362A0709FEF88149B18AEB2667E8641E28D7144942A0A12C8A84489",
-     "height": 7857924,
-     "ts": "2023-11-24T23:41:57Z",
-     "msg_index": 0,
-     "kind": "stake_enterprise",
-     "collection": "pixel-lions",
-     "token_id": "3930",
-     "from": "terra1exj6fxvrg6xuukgx4l90ujg3vh6420540mdr6scrj62u2shk33sqnp0stl",
-     "to": "terra1qcmnsdfdx8fj2mykmxtk7nk5gd35gsduz4krpx8ga6p9v5x5p6wsc5g06l",
-     "custodian": "enterprise_staking",
-     "source": "fcd:pixel-collection",
-     "role": "holder"
-    },
-    {
      "txhash": "39BDAB6C6D4C3A3E209A7D8CD3853E34DC6EC551A7E8A39A398F07801C1B169A",
      "height": 7858017,
      "ts": "2023-11-24T23:51:16Z",
@@ -44722,8 +44887,8 @@
   "terra1qgnzhadyj3cqvk8jrtptcmvsjjywncnj4ada3d": {
    "address": "terra1qgnzhadyj3cqvk8jrtptcmvsjjywncnj4ada3d",
    "first_seen": "2023-06-10T04:08:45Z",
-   "last_seen": "2024-10-05T14:27:16Z",
-   "events_count": 63,
+   "last_seen": "2026-12-16T06:32:36.793421788Z",
+   "events_count": 64,
    "counts": {
     "minted": 2,
     "transfers_in": 8,
@@ -44731,15 +44896,14 @@
     "stakes_enterprise": 10,
     "unstakes_enterprise": 10,
     "listings": 3,
-    "sold": 1,
+    "sold": 2,
     "delists": 1,
     "stakes": 8
    },
    "holdings_now": {
-    "total": 9,
+    "total": 8,
     "by_state": {
-     "staked": 8,
-     "listed:bbl": 1
+     "staked": 8
     },
     "tokens": [
      {
@@ -44791,19 +44955,6 @@
        "ts": "2023-06-12T10:59:18Z",
        "height": 5476687,
        "txhash": "AEB1D1977224EB0351423887C6F3865F0DFC276C7B8B5CC55C7CF1D367DE8B97"
-      },
-      "broken": false
-     },
-     {
-      "token_id": "907",
-      "state": "listed:bbl",
-      "since": "2024-09-21T07:35:24Z",
-      "since_height": 12174974,
-      "acquired": {
-       "kind": "transfer",
-       "ts": "2023-06-12T10:46:03Z",
-       "height": 5476554,
-       "txhash": "E6171FBD2E1C1761CBA4A52FB3FA21E0AE3D01AC0AAC43E60406692726A4E53D"
       },
       "broken": false
      },
@@ -44878,8 +45029,8 @@
     ]
    },
    "held_past": {
-    "total": 1,
-    "distinct_tokens": 1,
+    "total": 2,
+    "distinct_tokens": 2,
     "tokens": [
      {
       "token_id": "588",
@@ -44905,6 +45056,31 @@
        }
       },
       "held_days": 276.5
+     },
+     {
+      "token_id": "907",
+      "acquired": {
+       "kind": "transfer",
+       "ts": "2023-06-12T10:46:03Z",
+       "height": 5476554,
+       "txhash": "E6171FBD2E1C1761CBA4A52FB3FA21E0AE3D01AC0AAC43E60406692726A4E53D"
+      },
+      "released": {
+       "kind": "sale",
+       "ts": "2026-12-16T06:32:36.793421788Z",
+       "height": 24219468,
+       "txhash": "B17C034D7DF909EE7F515A097396CF3BA3162D3ED227DE67D64F93DBCF1D82FE",
+       "venue": "bbl",
+       "price": {
+        "amount": "80000000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml",
+        "symbol": "bLUNA",
+        "decimals": 6,
+        "usd": 3.680910121980292,
+        "usd_basis": "price-history:2026-12-16 (tla)"
+       }
+      },
+      "held_days": 1282.8
      }
     ]
    },
@@ -45868,6 +46044,53 @@
      "to": "terra127dehd2d6t7ynnezkxkre2w83ze0t7lmghpu6vn4y5mfmwfj5x9qqdh4sz",
      "custodian": "daodao_voting",
      "source": "fcd:pixel-collection",
+     "role": "from"
+    },
+    {
+     "txhash": "B17C034D7DF909EE7F515A097396CF3BA3162D3ED227DE67D64F93DBCF1D82FE",
+     "height": 24219468,
+     "ts": "2026-12-16T06:32:36.793421788Z",
+     "msg_index": 1,
+     "kind": "sale",
+     "collection": "pixel-lions",
+     "token_id": "907",
+     "venue": "bbl",
+     "from": "terra1qgnzhadyj3cqvk8jrtptcmvsjjywncnj4ada3d",
+     "to": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+     "price": {
+      "amount": "80000000",
+      "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+     },
+     "split": {
+      "legs": [
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra1jgk8dhtv0qf5s08jxrwecf4a04hdmeznqpty75",
+        "amount": "1600000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       },
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra10gdhgzt4hwj7gsdzf90xmttqa4hgm52awdpmmx",
+        "amount": "4000000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       },
+       {
+        "from": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+        "to": "terra1qgnzhadyj3cqvk8jrtptcmvsjjywncnj4ada3d",
+        "amount": "74400000",
+        "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+       }
+      ]
+     },
+     "via_offer": false,
+     "auction_id": "14059",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "bLUNA",
+     "denom_decimals": 6,
+     "usd": 3.680910121980292,
+     "usd_basis": "price-history:2026-12-16 (tla)",
+     "unit_usd": 0.04601137652475365,
      "role": "from"
     }
    ]
