@@ -4,7 +4,7 @@
  "shard": "7",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 8,
- "records": 2013,
+ "records": 2014,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -66338,45 +66338,22 @@
   "terra1xsc3yfhywg63jvtpe43gj6ymxgtk82w0m84fw7": {
    "address": "terra1xsc3yfhywg63jvtpe43gj6ymxgtk82w0m84fw7",
    "first_seen": "2025-07-06T13:42:47.040430733Z",
-   "last_seen": "2025-11-10T02:08:55.691626336Z",
-   "events_count": 31,
+   "last_seen": "2026-12-16T10:41:27.760403337Z",
+   "events_count": 32,
    "counts": {
     "locks_created": 2,
     "lock_adds": 28,
-    "locks_sent": 1
+    "locks_sent": 1,
+    "locks_withdrawn": 1
    },
    "holdings_now": {
-    "total": 1,
-    "by_state": {
-     "locked": 1
-    },
-    "tokens": [
-     {
-      "token_id": "1007",
-      "state": "locked",
-      "since": "2025-10-18T06:41:26.162120299Z",
-      "since_height": 17902715,
-      "acquired": {
-       "kind": "lock_create",
-       "ts": "2025-10-18T06:41:26.162120299Z",
-       "height": 17902715,
-       "txhash": "44D69119C10ECF68F340939FD3997AEAAFCC940D3283374F7A6AE93064230EC7",
-       "price": {
-        "amount": "453202",
-        "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
-        "symbol": "ampLUNA",
-        "decimals": 6,
-        "usd": 0.08089413690132,
-        "usd_basis": "price-history:2025-10-18 (LUNA×ratio(chain_anchored))"
-       }
-      },
-      "broken": false
-     }
-    ]
+    "total": 0,
+    "by_state": {},
+    "tokens": []
    },
    "held_past": {
-    "total": 1,
-    "distinct_tokens": 1,
+    "total": 2,
+    "distinct_tokens": 2,
     "tokens": [
      {
       "token_id": "730",
@@ -66401,6 +66378,38 @@
        "txhash": "8EBDDD210B0ADB0AA24DA84C434DBD5EED3FF6C859223E2138B6B20DA846DAC9"
       },
       "held_days": 73
+     },
+     {
+      "token_id": "1007",
+      "acquired": {
+       "kind": "lock_create",
+       "ts": "2025-10-18T06:41:26.162120299Z",
+       "height": 17902715,
+       "txhash": "44D69119C10ECF68F340939FD3997AEAAFCC940D3283374F7A6AE93064230EC7",
+       "price": {
+        "amount": "453202",
+        "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+        "symbol": "ampLUNA",
+        "decimals": 6,
+        "usd": 0.08089413690132,
+        "usd_basis": "price-history:2025-10-18 (LUNA×ratio(chain_anchored))"
+       }
+      },
+      "released": {
+       "kind": "lock_withdraw",
+       "ts": "2026-12-16T10:41:27.760403337Z",
+       "height": 24222040,
+       "txhash": "2FABC8550493BA22F25B72CC0B7555E5A2F6864D8391CA25EEF09A01C868EC8A",
+       "price": {
+        "amount": "682943920",
+        "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+        "symbol": "ampLUNA",
+        "decimals": 6,
+        "usd": null,
+        "usd_basis": null
+       }
+      },
+      "held_days": 424.2
      }
     ]
    },
@@ -67275,6 +67284,26 @@
      "usd": 0.86988676057764,
      "usd_basis": "price-history:2025-11-10 (LUNA×ratio(interpolated))",
      "unit_usd": 0.17663242,
+     "role": "from"
+    },
+    {
+     "txhash": "2FABC8550493BA22F25B72CC0B7555E5A2F6864D8391CA25EEF09A01C868EC8A",
+     "height": 24222040,
+     "ts": "2026-12-16T10:41:27.760403337Z",
+     "msg_index": 0,
+     "kind": "lock_withdraw",
+     "collection": "tla-locks",
+     "token_id": "1007",
+     "from": "terra1xsc3yfhywg63jvtpe43gj6ymxgtk82w0m84fw7",
+     "price": {
+      "amount": "682943920",
+      "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+     },
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "ampLUNA",
+     "denom_decimals": 6,
+     "usd": null,
+     "usd_reason": "price_history_month_missing:2026/12",
      "role": "from"
     }
    ]
