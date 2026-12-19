@@ -4,7 +4,7 @@
  "shard": "t",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 64,
- "records": 1200,
+ "records": 1201,
  "system_addresses_excluded": 16,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -30354,15 +30354,17 @@
   "terra1xmc2w9mhahkqv0rtg8dd3d0nrtzm6fpdk29r5t": {
    "address": "terra1xmc2w9mhahkqv0rtg8dd3d0nrtzm6fpdk29r5t",
    "first_seen": "2026-10-04T06:34:45.253294123Z",
-   "last_seen": "2026-10-04T07:05:14.638761331Z",
-   "events_count": 72,
+   "last_seen": "2026-12-19T13:49:45.814031546Z",
+   "events_count": 73,
    "counts": {
-    "transfers_in": 72
+    "transfers_in": 72,
+    "listings": 1
    },
    "holdings_now": {
     "total": 72,
     "by_state": {
-     "liquid": 72
+     "liquid": 71,
+     "listed:bbl": 1
     },
     "tokens": [
      {
@@ -30770,9 +30772,9 @@
      },
      {
       "token_id": "4306",
-      "state": "liquid",
-      "since": "2026-10-04T06:36:35.246592085Z",
-      "since_height": 23129787,
+      "state": "listed:bbl",
+      "since": "2026-12-19T13:49:45.814031546Z",
+      "since_height": 24268924,
       "acquired": {
        "kind": "transfer",
        "ts": "2026-10-04T06:36:35.246592085Z",
@@ -32258,6 +32260,30 @@
      "to": "terra1xmc2w9mhahkqv0rtg8dd3d0nrtzm6fpdk29r5t",
      "source": "forward:org-nft-flows",
      "role": "to"
+    },
+    {
+     "txhash": "E813024B76FF10585309ACC7E2D8BD2E256D311FF05FC5149CF5E6EF51E62A6C",
+     "height": 24268924,
+     "ts": "2026-12-19T13:49:45.814031546Z",
+     "msg_index": 0,
+     "kind": "list",
+     "collection": "adao",
+     "token_id": "4306",
+     "venue": "bbl",
+     "from": "terra1xmc2w9mhahkqv0rtg8dd3d0nrtzm6fpdk29r5t",
+     "to": "terra1ej4cv98e9g2zjefr5auf2nwtq4xl3dm7x0qml58yna2ml2hk595s7gccs9",
+     "price": {
+      "amount": "10000000000",
+      "denom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml"
+     },
+     "auction_id": "17881",
+     "auction_type": "buy_now",
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "bLUNA",
+     "denom_decimals": 6,
+     "usd": null,
+     "usd_reason": "price_history_month_missing:2026/12",
+     "role": "from"
     }
    ]
   },
