@@ -4,7 +4,7 @@
  "shard": "u",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 6,
- "records": 98,
+ "records": 99,
  "system_addresses_excluded": 7,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -54,34 +54,45 @@
   "terra165zsmxxvgrk87yp4p3cg6vaahylprh6nhdpkxu": {
    "address": "terra165zsmxxvgrk87yp4p3cg6vaahylprh6nhdpkxu",
    "first_seen": "2025-10-09T16:01:32.076115166Z",
-   "last_seen": "2025-10-09T16:01:32.076115166Z",
-   "events_count": 1,
-   "counts": {},
+   "last_seen": "2026-12-21T12:26:13.46540825Z",
+   "events_count": 2,
+   "counts": {
+    "locks_withdrawn": 1
+   },
    "holdings_now": {
+    "total": 0,
+    "by_state": {},
+    "tokens": []
+   },
+   "held_past": {
     "total": 1,
-    "by_state": {
-     "locked": 1
-    },
+    "distinct_tokens": 1,
     "tokens": [
      {
       "token_id": "972",
-      "state": "locked",
-      "since": "2025-10-09T16:01:32.076115166Z",
-      "since_height": 17775670,
       "acquired": {
        "kind": "lock_split",
        "ts": "2025-10-09T16:01:32.076115166Z",
        "height": 17775670,
        "txhash": "A364A987F46EE447A22FCA854A84F0381597666A85610CDFEC0A18C705C8F852"
       },
-      "broken": false
+      "released": {
+       "kind": "lock_withdraw",
+       "ts": "2026-12-21T12:26:13.46540825Z",
+       "height": 24298029,
+       "txhash": "1B89951D4C4F0BCC5F690B1422F27CF23087DD1D4BA008C7467683CB0F3D6FCA",
+       "price": {
+        "amount": "125405573",
+        "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+        "symbol": "ampLUNA",
+        "decimals": 6,
+        "usd": null,
+        "usd_basis": null
+       }
+      },
+      "held_days": 437.9
      }
     ]
-   },
-   "held_past": {
-    "total": 0,
-    "distinct_tokens": 0,
-    "tokens": []
    },
    "held_past_note": "closed positions; acquired:null = the ledger never saw the wallet get the token (it saw it leave, list, stake or come back), never a guess",
    "held_ever_distinct": 1,
@@ -124,6 +135,26 @@
      },
      "source": "tla-flows/raw:17480495-17930494",
      "role": "to"
+    },
+    {
+     "txhash": "1B89951D4C4F0BCC5F690B1422F27CF23087DD1D4BA008C7467683CB0F3D6FCA",
+     "height": 24298029,
+     "ts": "2026-12-21T12:26:13.46540825Z",
+     "msg_index": 0,
+     "kind": "lock_withdraw",
+     "collection": "tla-locks",
+     "token_id": "972",
+     "from": "terra165zsmxxvgrk87yp4p3cg6vaahylprh6nhdpkxu",
+     "price": {
+      "amount": "125405573",
+      "denom": "cw20:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+     },
+     "source": "forward:org-nft-flows",
+     "denom_symbol": "ampLUNA",
+     "denom_decimals": 6,
+     "usd": null,
+     "usd_reason": "price_history_month_missing:2026/12",
+     "role": "from"
     }
    ]
   },
