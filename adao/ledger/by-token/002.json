@@ -8,7 +8,7 @@
   299
  ],
  "tokens_with_records": 100,
- "records": 372,
+ "records": 373,
  "note": "every live ledger record of these tokens (superseded rows excluded), sorted; rebuilt by org-nft-flows when a token in this shard gains or re-prices a record",
  "tokens": {
   "200": [
@@ -94,7 +94,7 @@
     "txhash": "A5C0A8B7C468C2F4491B550BDCD3CA9F932006BECFBEB2A83FDBF97295FFFF91",
     "height": 17802919,
     "ts": "2025-10-11T12:19:07.862224163Z",
-    "msg_index": 0,
+    "msg_index": 1,
     "kind": "stake",
     "collection": "adao",
     "token_id": "200",
@@ -5024,6 +5024,20 @@
     "to": "terra1c57ur376szdv8rtes6sa9nst4k536dynunksu8tx5zu4z5u3am6qmvqx47",
     "custodian": "daodao_voting",
     "source": "fcd:adao-collection"
+   },
+   {
+    "txhash": "53D712951D1ADAC37C33767E7A2B8899EDDC1609792EFEA72F2A51F22BBEAABA",
+    "height": 24292370,
+    "ts": "2026-12-21T03:22:42.258758883Z",
+    "msg_index": 0,
+    "kind": "unstake",
+    "collection": "adao",
+    "token_id": "286",
+    "from": "terra1c57ur376szdv8rtes6sa9nst4k536dynunksu8tx5zu4z5u3am6qmvqx47",
+    "to": "terra1n8utaly5st5du65fgaqawhrkvm0qrlfws9kymc",
+    "custodian": "daodao_voting",
+    "claim_duration": "time: 604800",
+    "source": "forward:org-nft-flows"
    }
   ],
   "287": [
@@ -5553,7 +5567,7 @@
     "txhash": "FA51CF994DFE66136ADF8004CFF8AF20316520E38938444FD07E1D9851A415C2",
     "height": 16451623,
     "ts": "2025-07-11T15:21:28.565885906Z",
-    "msg_index": 0,
+    "msg_index": 1,
     "kind": "sale",
     "collection": "adao",
     "token_id": "295",
@@ -5589,15 +5603,11 @@
     "via_offer": false,
     "auction_id": "17323",
     "source": "tla-flows/raw:16327439-16777438",
-    "repair": "buy-now-settle-1.1.4",
-    "repaired_at": "2026-09-14T01:20:59.747Z",
-    "repair_note": "sale re-derived from the raw tx with classify.js 1.1.4 (BBL buy-now = place_bid + settle in one tx); supersedes the verb-less venue_out of the same tx",
-    "usd": 127.62577,
     "denom_symbol": "bLUNA",
     "denom_decimals": 6,
+    "usd": 127.62577,
     "usd_basis": "price-history:2025-07-11 (LUNA×ratio(interpolated))",
-    "unit_usd": 0.25525154,
-    "usd_repriced_at": "2026-09-18T18:49:01.692Z"
+    "unit_usd": 0.25525154
    },
    {
     "txhash": "9451BBFEC8AD66FA1B70B7F70CBA7EFB06BAEE100D9CD3CA5ACB8383CDA37F8E",
