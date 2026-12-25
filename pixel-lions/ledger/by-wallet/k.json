@@ -4,7 +4,7 @@
  "shard": "k",
  "shard_of": "last character of the bech32 address (terra1…x77ulw → w); non-terra → x",
  "wallets_in_shard": 42,
- "records": 1801,
+ "records": 1802,
  "system_addresses_excluded": 16,
  "rules": {
   "replay_order": "by height, then acquisition → return-from-custody → transfer → custody-entry → destruction (a wallet cannot move what it has not received), then msg_index",
@@ -17403,8 +17403,8 @@
   "terra1r8w7rvsg6j2c22jdq0jp02cgyspa7r5hzc95zk": {
    "address": "terra1r8w7rvsg6j2c22jdq0jp02cgyspa7r5hzc95zk",
    "first_seen": "2023-06-09T22:01:43Z",
-   "last_seen": "2026-04-09T05:51:32.770733317Z",
-   "events_count": 617,
+   "last_seen": "2026-12-25T07:00:42.493981772Z",
+   "events_count": 618,
    "counts": {
     "minted": 9,
     "transfers_in": 24,
@@ -17415,22 +17415,21 @@
     "listings": 5,
     "delists": 5,
     "unstakes_enterprise": 129,
-    "stakes": 86,
+    "stakes": 87,
     "unstakes": 44,
     "claims": 44
    },
    "holdings_now": {
     "total": 43,
     "by_state": {
-     "liquid": 1,
-     "staked": 42
+     "staked": 43
     },
     "tokens": [
      {
       "token_id": "12",
-      "state": "liquid",
-      "since": "2026-04-09T05:51:32.770733317Z",
-      "since_height": 20471271,
+      "state": "staked",
+      "since": "2026-12-25T07:00:42.493981772Z",
+      "since_height": 24354746,
       "acquired": {
        "kind": "sale",
        "ts": "2026-04-09T05:51:32.770733317Z",
@@ -27546,6 +27545,20 @@
      "usd_basis": "price-history:2026-04-09 (LUNA×ratio(interpolated))",
      "unit_usd": 0.09415888,
      "role": "to"
+    },
+    {
+     "txhash": "75642D215BF49848D059DE61C25278FC8F11BDD67764B075D24AA7A0A6BE89B2",
+     "height": 24354746,
+     "ts": "2026-12-25T07:00:42.493981772Z",
+     "msg_index": 0,
+     "kind": "stake",
+     "collection": "pixel-lions",
+     "token_id": "12",
+     "from": "terra1r8w7rvsg6j2c22jdq0jp02cgyspa7r5hzc95zk",
+     "to": "terra127dehd2d6t7ynnezkxkre2w83ze0t7lmghpu6vn4y5mfmwfj5x9qqdh4sz",
+     "custodian": "daodao_voting",
+     "source": "forward:org-nft-flows",
+     "role": "from"
     }
    ]
   },
